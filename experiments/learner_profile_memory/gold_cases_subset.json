@@ -1,0 +1,59 @@
+[
+  {
+    "case_id": "dlgkt_tcp_confusion_001",
+    "paper_module": [
+      "Dialogue-KT",
+      "LLM-KT",
+      "TutorLLM"
+    ],
+    "question": "TCP 拥塞控制和流量控制有什么区别？慢开始阶段拥塞窗口如何变化？",
+    "student_answer": "它们都是用滑动窗口控制发送速度，接收方窗口变大拥塞窗口也会变大，慢开始应该是线性增加。",
+    "expected_primary_point": "TCP拥塞控制",
+    "expected_primary_point_keywords": [
+      "TCP拥塞控制",
+      "拥塞控制"
+    ],
+    "expected_weakness_type": "confusion_gap",
+    "expected_observed_correct": false,
+    "expected_profile_patch": {
+      "weak_points": [
+        "TCP拥塞控制"
+      ],
+      "misconceptions": [
+        "混淆拥塞控制和流量控制",
+        "混淆拥塞窗口和滑动窗口"
+      ],
+      "resource_preference": []
+    }
+  },
+  {
+    "case_id": "profile_pref_006",
+    "paper_module": [
+      "User Profile with LLMs",
+      "TutorLLM"
+    ],
+    "question": "我准备考 408，数据结构还可以，计网比较弱，喜欢例题讲解，每天能学 2 小时。先帮我看 TCP 拥塞控制。",
+    "student_answer": "我不太懂拥塞窗口和接收窗口的区别，最好用图和例题讲。",
+    "expected_primary_point": "TCP拥塞控制",
+    "expected_primary_point_keywords": [
+      "TCP拥塞控制",
+      "TCP滑动窗口",
+      "TCP"
+    ],
+    "expected_weakness_type": "confusion_gap",
+    "expected_observed_correct": false,
+    "expected_profile_patch": {
+      "weak_points": [
+        "TCP拥塞控制"
+      ],
+      "misconceptions": [
+        "混淆拥塞窗口和接收窗口"
+      ],
+      "resource_preference": [
+        "例题讲解",
+        "图示讲解"
+      ],
+      "learning_pace": "每天 2 小时"
+    }
+  }
+]

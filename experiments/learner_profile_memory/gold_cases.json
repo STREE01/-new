@@ -1,0 +1,531 @@
+[
+  {
+    "case_id": "dlgkt_tcp_confusion_001",
+    "paper_module": ["Dialogue-KT", "LLM-KT", "TutorLLM"],
+    "question": "TCP 拥塞控制和流量控制有什么区别？慢开始阶段拥塞窗口如何变化？",
+    "student_answer": "它们都是用滑动窗口控制发送速度，接收方窗口变大拥塞窗口也会变大，慢开始应该是线性增加。",
+    "expected_primary_point": "TCP拥塞控制",
+    "expected_primary_point_keywords": ["TCP拥塞控制", "拥塞控制"],
+    "expected_weakness_type": "confusion_gap",
+    "expected_observed_correct": false,
+    "expected_profile_patch": {
+      "weak_points": ["TCP拥塞控制"],
+      "misconceptions": ["混淆拥塞控制和流量控制", "混淆拥塞窗口和滑动窗口"],
+      "resource_preference": []
+    }
+  },
+  {
+    "case_id": "dlgkt_tcp_unknown_002",
+    "paper_module": ["Dialogue-KT", "LLM-KT"],
+    "question": "请说明 TCP 三次握手的主要目的，以及为什么不能只握手两次。",
+    "student_answer": "不知道，三次握手这个我忘了。",
+    "expected_primary_point": "TCP连接管理",
+    "expected_primary_point_keywords": ["TCP连接管理", "TCP"],
+    "expected_weakness_type": "direct_gap",
+    "expected_observed_correct": false,
+    "expected_profile_patch": {
+      "weak_points": ["TCP连接管理"],
+      "misconceptions": ["基础概念未激活"],
+      "resource_preference": []
+    }
+  },
+  {
+    "case_id": "dlgkt_tree_traversal_003",
+    "paper_module": ["Dialogue-KT", "LLM-KT", "Goal-driven PLPP"],
+    "question": "已知一棵二叉树的先序序列和中序序列，如何唯一确定这棵二叉树？",
+    "student_answer": "先序第一个是根，然后在中序里找到根，左边是左子树右边是右子树，再递归处理左右子树。",
+    "expected_primary_point": "二叉树遍历",
+    "expected_primary_point_keywords": ["二叉树遍历", "二叉树"],
+    "expected_weakness_type": "direct_gap",
+    "expected_observed_correct": true,
+    "expected_profile_patch": {
+      "weak_points": [],
+      "misconceptions": [],
+      "resource_preference": []
+    }
+  },
+  {
+    "case_id": "dlgkt_hash_conflict_004",
+    "paper_module": ["Dialogue-KT", "LLM-KT", "TutorLLM"],
+    "question": "哈希表发生冲突时，开放定址法和链地址法的处理思路有什么区别？",
+    "student_answer": "开放定址法就是在原位置挂一个链表，链地址法是在表里继续找下一个空位置。",
+    "expected_primary_point": "哈希表",
+    "expected_primary_point_keywords": ["哈希表"],
+    "expected_weakness_type": "confusion_gap",
+    "expected_observed_correct": false,
+    "expected_profile_patch": {
+      "weak_points": ["哈希表"],
+      "misconceptions": ["混淆开放定址法和链地址法"],
+      "resource_preference": []
+    }
+  },
+  {
+    "case_id": "dlgkt_routing_confusion_005",
+    "paper_module": ["Dialogue-KT", "LLM-KT", "Graph Memory"],
+    "question": "距离向量路由算法和链路状态路由算法的核心区别是什么？",
+    "student_answer": "距离向量应该每个路由器都知道全网拓扑，然后用 Dijkstra 算最短路；链路状态是只和邻居交换距离表。",
+    "expected_primary_point": "路由选择",
+    "expected_primary_point_keywords": ["路由选择", "内部网关协议RIP/OSPF"],
+    "expected_weakness_type": "confusion_gap",
+    "expected_observed_correct": false,
+    "expected_profile_patch": {
+      "weak_points": ["路由选择"],
+      "misconceptions": ["混淆距离向量和链路状态"],
+      "resource_preference": []
+    }
+  },
+  {
+    "case_id": "profile_pref_006",
+    "paper_module": ["User Profile with LLMs", "TutorLLM"],
+    "question": "我准备考 408，数据结构还可以，计网比较弱，喜欢例题讲解，每天能学 2 小时。先帮我看 TCP 拥塞控制。",
+    "student_answer": "我不太懂拥塞窗口和接收窗口的区别，最好用图和例题讲。",
+    "expected_primary_point": "TCP拥塞控制",
+    "expected_primary_point_keywords": ["TCP拥塞控制", "TCP滑动窗口", "TCP"],
+    "expected_weakness_type": "confusion_gap",
+    "expected_observed_correct": false,
+    "expected_profile_patch": {
+      "weak_points": ["TCP拥塞控制"],
+      "misconceptions": ["混淆拥塞窗口和接收窗口"],
+      "resource_preference": ["example_explanation", "visual_explanation"],
+      "learning_pace": "每天 2 小时",
+      "learning_goal": "准备408，先补TCP拥塞控制"
+    }
+  },
+  {
+    "case_id": "goal_path_007",
+    "paper_module": ["Goal-driven PLPP", "TutorLLM"],
+    "question": "我两周后要集中复习计算机网络，目标是把运输层和网络层选择题正确率提到 80%。",
+    "student_answer": "运输层里 TCP 连接管理和拥塞控制经常混，网络层路由选择也不稳。",
+    "expected_primary_point": "TCP连接管理",
+    "expected_primary_point_keywords": ["TCP连接管理", "TCP拥塞控制", "路由选择", "TCP"],
+    "expected_weakness_type": "confusion_gap",
+    "expected_observed_correct": false,
+    "expected_profile_patch": {
+      "weak_points": ["TCP连接管理", "TCP拥塞控制", "路由选择"],
+      "learning_goal": "两周内把运输层和网络层选择题正确率提到80%",
+      "misconceptions": ["TCP连接管理和拥塞控制混淆"],
+      "resource_preference": []
+    }
+  },
+  {
+    "case_id": "algo_complexity_008",
+    "paper_module": ["Dialogue-KT", "LLM-KT"],
+    "question": "时间复杂度 O(nlogn) 和 O(n^2) 的差别是什么？为什么排序算法分析要看最坏、平均和最好情况？",
+    "student_answer": "O(nlogn) 一定比 O(n^2) 慢，因为 logn 比 n 大；最好情况就是所有输入都最快。",
+    "expected_primary_point": "算法复杂度",
+    "expected_primary_point_keywords": ["算法复杂度", "排序稳定性与复杂度"],
+    "expected_weakness_type": "concept_gap",
+    "expected_observed_correct": false,
+    "expected_profile_patch": {
+      "weak_points": ["算法复杂度"],
+      "misconceptions": ["混淆复杂度增长关系"],
+      "resource_preference": []
+    }
+  },
+  {
+    "case_id": "seq_list_vs_linked_009",
+    "paper_module": ["Dialogue-KT", "LLM-KT"],
+    "question": "顺序表和单链表在插入、删除时的主要差异是什么？",
+    "student_answer": "顺序表插入删除不需要移动元素，单链表才需要整体后移，所以顺序表更适合频繁插删。",
+    "expected_primary_point": "顺序表",
+    "expected_primary_point_keywords": ["顺序表", "单链表"],
+    "expected_weakness_type": "confusion_gap",
+    "expected_observed_correct": false,
+    "expected_profile_patch": {
+      "weak_points": ["顺序表"],
+      "misconceptions": ["混淆顺序表和单链表"],
+      "resource_preference": []
+    }
+  },
+  {
+    "case_id": "linked_head_insert_010",
+    "paper_module": ["Dialogue-KT", "LLM-KT"],
+    "question": "单链表头插法为什么通常是 O(1)？",
+    "student_answer": "因为头插法虽然在表头插，但是还是要先遍历到链表尾部，找到最后一个结点再连回去。",
+    "expected_primary_point": "单链表",
+    "expected_primary_point_keywords": ["单链表"],
+    "expected_weakness_type": "concept_gap",
+    "expected_observed_correct": false,
+    "expected_profile_patch": {
+      "weak_points": ["单链表"],
+      "misconceptions": ["误解头插法指针变化"],
+      "resource_preference": []
+    }
+  },
+  {
+    "case_id": "circular_queue_011",
+    "paper_module": ["Dialogue-KT", "LLM-KT"],
+    "question": "循环队列中，队空和队满的判定条件如何区分？",
+    "student_answer": "front==rear 表示队满，(rear+1)%maxsize==front 表示队空。",
+    "expected_primary_point": "循环队列",
+    "expected_primary_point_keywords": ["循环队列"],
+    "expected_weakness_type": "confusion_gap",
+    "expected_observed_correct": false,
+    "expected_profile_patch": {
+      "weak_points": ["循环队列"],
+      "misconceptions": ["混淆队空与队满判定"],
+      "resource_preference": []
+    }
+  },
+  {
+    "case_id": "kmp_next_012",
+    "paper_module": ["Dialogue-KT", "LLM-KT"],
+    "question": "KMP 算法里的 next 数组表示什么？它起什么作用？",
+    "student_answer": "next 数组就是模式串在主串里每次真正匹配到的位置，失配时直接跳到这个位置。",
+    "expected_primary_point": "KMP模式匹配",
+    "expected_primary_point_keywords": ["KMP模式匹配", "KMP"],
+    "expected_weakness_type": "concept_gap",
+    "expected_observed_correct": false,
+    "expected_profile_patch": {
+      "weak_points": ["KMP模式匹配"],
+      "misconceptions": ["误解next数组作用"],
+      "resource_preference": []
+    }
+  },
+  {
+    "case_id": "shortest_path_confusion_013",
+    "paper_module": ["Dialogue-KT", "LLM-KT", "KnowLP"],
+    "question": "Dijkstra 和 Floyd 算法在解决最短路径问题时各自适用什么场景？",
+    "student_answer": "Dijkstra 适合所有源点对最短路径，还能处理负权；Floyd 主要做单源最短路。",
+    "expected_primary_point": "最短路径",
+    "expected_primary_point_keywords": ["最短路径", "Dijkstra", "Floyd"],
+    "expected_weakness_type": "confusion_gap",
+    "expected_observed_correct": false,
+    "expected_profile_patch": {
+      "weak_points": ["最短路径"],
+      "misconceptions": ["混淆Dijkstra和Floyd"],
+      "resource_preference": []
+    }
+  },
+  {
+    "case_id": "topological_critical_014",
+    "paper_module": ["Dialogue-KT", "KnowLP"],
+    "question": "拓扑排序和关键路径分析之间是什么关系？",
+    "student_answer": "先用最短路径算法找到关键路径，再按关键路径结果去做拓扑排序。",
+    "expected_primary_point": "拓扑排序与关键路径",
+    "expected_primary_point_keywords": ["拓扑排序与关键路径", "拓扑排序", "关键路径"],
+    "expected_weakness_type": "confusion_gap",
+    "expected_observed_correct": false,
+    "expected_profile_patch": {
+      "weak_points": ["拓扑排序与关键路径"],
+      "misconceptions": ["混淆拓扑排序与关键路径"],
+      "resource_preference": []
+    }
+  },
+  {
+    "case_id": "sorting_stability_015",
+    "paper_module": ["Dialogue-KT", "LLM-KT"],
+    "question": "什么是排序稳定性？冒泡排序、选择排序、快速排序中哪些是稳定的？",
+    "student_answer": "稳定性就是排完以后元素大小关系没变，选择排序是稳定的，冒泡排序不稳定。",
+    "expected_primary_point": "排序稳定性与复杂度",
+    "expected_primary_point_keywords": ["排序稳定性与复杂度", "排序稳定性"],
+    "expected_weakness_type": "concept_gap",
+    "expected_observed_correct": false,
+    "expected_profile_patch": {
+      "weak_points": ["排序稳定性与复杂度"],
+      "misconceptions": ["误解稳定性定义"],
+      "resource_preference": []
+    }
+  },
+  {
+    "case_id": "arp_dns_016",
+    "paper_module": ["Dialogue-KT", "LLM-KT"],
+    "question": "ARP 协议的作用是什么？它和 DNS 有什么不同？",
+    "student_answer": "ARP 就是把域名解析成 IP 地址，和 DNS 差不多，只不过工作在链路层。",
+    "expected_primary_point": "ARP协议",
+    "expected_primary_point_keywords": ["ARP协议", "DNS"],
+    "expected_weakness_type": "confusion_gap",
+    "expected_observed_correct": false,
+    "expected_profile_patch": {
+      "weak_points": ["ARP协议"],
+      "misconceptions": ["混淆ARP与DNS"],
+      "resource_preference": []
+    }
+  },
+  {
+    "case_id": "subnet_mask_017",
+    "paper_module": ["Dialogue-KT", "LLM-KT"],
+    "question": "IP 地址 192.168.1.0/26 中，主机位和子网掩码该如何理解？",
+    "student_answer": "/26 表示有 26 位主机位，所以这个网段能分出很多很小的子网。",
+    "expected_primary_point": "IP地址与子网划分",
+    "expected_primary_point_keywords": ["IP地址与子网划分", "子网划分"],
+    "expected_weakness_type": "concept_gap",
+    "expected_observed_correct": false,
+    "expected_profile_patch": {
+      "weak_points": ["IP地址与子网划分"],
+      "misconceptions": ["误解子网掩码与主机位"],
+      "resource_preference": []
+    }
+  },
+  {
+    "case_id": "icmp_018",
+    "paper_module": ["Dialogue-KT", "LLM-KT"],
+    "question": "ICMP 协议主要用来做什么？和 ARP 有什么区别？",
+    "student_answer": "ICMP 就是用来查 IP 对应 MAC 地址的，所以和 ARP 作用一样，只是封装位置不同。",
+    "expected_primary_point": "ICMP协议",
+    "expected_primary_point_keywords": ["ICMP协议", "ARP协议"],
+    "expected_weakness_type": "confusion_gap",
+    "expected_observed_correct": false,
+    "expected_profile_patch": {
+      "weak_points": ["ICMP协议"],
+      "misconceptions": ["混淆ICMP与ARP"],
+      "resource_preference": []
+    }
+  },
+  {
+    "case_id": "udp_tcp_019",
+    "paper_module": ["Dialogue-KT", "LLM-KT"],
+    "question": "UDP 和 TCP 的主要区别是什么？为什么说 UDP 更轻量？",
+    "student_answer": "UDP 比 TCP 慢，因为每个数据报都要确认和重传，所以开销更大。",
+    "expected_primary_point": "UDP协议",
+    "expected_primary_point_keywords": ["UDP协议", "TCP"],
+    "expected_weakness_type": "confusion_gap",
+    "expected_observed_correct": false,
+    "expected_profile_patch": {
+      "weak_points": ["UDP协议"],
+      "misconceptions": ["混淆UDP与TCP可靠性"],
+      "resource_preference": []
+    }
+  },
+  {
+    "case_id": "tcp_reliable_transfer_020",
+    "paper_module": ["Dialogue-KT", "LLM-KT"],
+    "question": "TCP 可靠传输中，确认号和序号各表示什么？",
+    "student_answer": "确认号就是当前这个报文段自己的编号，序号表示对方下一次该确认的字节位置。",
+    "expected_primary_point": "TCP可靠传输",
+    "expected_primary_point_keywords": ["TCP可靠传输", "TCP"],
+    "expected_weakness_type": "concept_gap",
+    "expected_observed_correct": false,
+    "expected_profile_patch": {
+      "weak_points": ["TCP可靠传输"],
+      "misconceptions": ["混淆确认号和序号"],
+      "resource_preference": []
+    }
+  },
+  {
+    "case_id": "tcp_sliding_window_021",
+    "paper_module": ["Dialogue-KT", "LLM-KT"],
+    "question": "TCP 滑动窗口什么时候可以前移？发送窗口和接收窗口是什么关系？",
+    "student_answer": "只要接收窗口变大，发送窗口就一定能前移，所以两个窗口本质上是同一个窗口。",
+    "expected_primary_point": "TCP滑动窗口",
+    "expected_primary_point_keywords": ["TCP滑动窗口", "TCP拥塞控制"],
+    "expected_weakness_type": "confusion_gap",
+    "expected_observed_correct": false,
+    "expected_profile_patch": {
+      "weak_points": ["TCP滑动窗口"],
+      "misconceptions": ["混淆发送窗口和接收窗口"],
+      "resource_preference": []
+    }
+  },
+  {
+    "case_id": "http_web_022",
+    "paper_module": ["Dialogue-KT", "LLM-KT"],
+    "question": "HTTP 404、301、200 分别表示什么？GET 和 POST 在语义上有什么区别？",
+    "student_answer": "404 说明请求成功找到了页面，301 是永久成功，GET 和 POST 都能随便改服务器状态。",
+    "expected_primary_point": "HTTP与Web",
+    "expected_primary_point_keywords": ["HTTP与Web", "HTTP"],
+    "expected_weakness_type": "concept_gap",
+    "expected_observed_correct": false,
+    "expected_profile_patch": {
+      "weak_points": ["HTTP与Web"],
+      "misconceptions": ["误解状态码与请求方法"],
+      "resource_preference": []
+    }
+  },
+  {
+    "case_id": "osi_tcpip_023",
+    "paper_module": ["Dialogue-KT", "LLM-KT"],
+    "question": "OSI 参考模型和 TCP/IP 模型的主要对应关系是什么？",
+    "student_answer": "OSI 的会话层和表示层应该都属于 TCP/IP 的网络层，所以 TCP/IP 比 OSI 多一层。",
+    "expected_primary_point": "OSI/RM与TCP/IP模型",
+    "expected_primary_point_keywords": ["OSI/RM与TCP/IP模型", "TCP/IP模型", "OSI"],
+    "expected_weakness_type": "confusion_gap",
+    "expected_observed_correct": false,
+    "expected_profile_patch": {
+      "weak_points": ["OSI/RM与TCP/IP模型"],
+      "misconceptions": ["混淆OSI与TCP/IP分层"],
+      "resource_preference": []
+    }
+  },
+  {
+    "case_id": "ppp_024",
+    "paper_module": ["Dialogue-KT", "LLM-KT"],
+    "question": "PPP 协议工作在哪一层？主要解决什么问题？",
+    "student_answer": "PPP 工作在运输层，主要负责不同自治系统之间的动态路由选择。",
+    "expected_primary_point": "PPP协议",
+    "expected_primary_point_keywords": ["PPP协议"],
+    "expected_weakness_type": "concept_gap",
+    "expected_observed_correct": false,
+    "expected_profile_patch": {
+      "weak_points": ["PPP协议"],
+      "misconceptions": ["误解PPP工作层次"],
+      "resource_preference": []
+    }
+  },
+  {
+    "case_id": "ethernet_csma_025",
+    "paper_module": ["Dialogue-KT", "LLM-KT"],
+    "question": "CSMA/CD 在以太网中是如何工作的？它什么时候才会检测冲突？",
+    "student_answer": "只有交换机返回确认后主机才会开始冲突检测，所以现在以太网主要靠确认避免冲突。",
+    "expected_primary_point": "以太网与CSMA/CD",
+    "expected_primary_point_keywords": ["以太网与CSMA/CD", "CSMA/CD"],
+    "expected_weakness_type": "concept_gap",
+    "expected_observed_correct": false,
+    "expected_profile_patch": {
+      "weak_points": ["以太网与CSMA/CD"],
+      "misconceptions": ["误解冲突检测条件"],
+      "resource_preference": []
+    }
+  },
+  {
+    "case_id": "digital_signature_026",
+    "paper_module": ["Dialogue-KT", "LLM-KT"],
+    "question": "数字签名的主要目的是什么？它和加密有何不同？",
+    "student_answer": "数字签名就是把整个文件加密起来，主要目的是保密，所以和加密其实是同一件事。",
+    "expected_primary_point": "数字签名与鉴别",
+    "expected_primary_point_keywords": ["数字签名与鉴别", "数字签名"],
+    "expected_weakness_type": "confusion_gap",
+    "expected_observed_correct": false,
+    "expected_profile_patch": {
+      "weak_points": ["数字签名与鉴别"],
+      "misconceptions": ["混淆加密与签名"],
+      "resource_preference": []
+    }
+  },
+  {
+    "case_id": "transport_port_027",
+    "paper_module": ["Dialogue-KT", "LLM-KT"],
+    "question": "运输层端口号的作用是什么？为什么说它支撑了进程间复用与分用？",
+    "student_answer": "端口号主要用来标识主机，所以复用其实是主机之间的复用，和进程没有关系。",
+    "expected_primary_point": "运输层端口与复用",
+    "expected_primary_point_keywords": ["运输层端口与复用", "端口"],
+    "expected_weakness_type": "concept_gap",
+    "expected_observed_correct": false,
+    "expected_profile_patch": {
+      "weak_points": ["运输层端口与复用"],
+      "misconceptions": ["误解端口与进程复用"],
+      "resource_preference": []
+    }
+  },
+  {
+    "case_id": "ip_datagram_028",
+    "paper_module": ["Dialogue-KT", "LLM-KT"],
+    "question": "IP 数据报为什么会分片？分片与重组分别发生在哪里？",
+    "student_answer": "分片一般只会在目的主机发送前完成，路由器不会处理分片，重组在中间路由器完成。",
+    "expected_primary_point": "IP数据报",
+    "expected_primary_point_keywords": ["IP数据报", "分片"],
+    "expected_weakness_type": "concept_gap",
+    "expected_observed_correct": false,
+    "expected_profile_patch": {
+      "weak_points": ["IP数据报"],
+      "misconceptions": ["误解分片与重组位置"],
+      "resource_preference": []
+    }
+  },
+  {
+    "case_id": "rip_ospf_029",
+    "paper_module": ["Dialogue-KT", "LLM-KT"],
+    "question": "RIP 和 OSPF 分别属于哪类内部网关协议？它们的核心度量依据是什么？",
+    "student_answer": "RIP 属于链路状态协议，主要度量带宽；OSPF 属于距离向量协议，主要按跳数选路。",
+    "expected_primary_point": "内部网关协议RIP/OSPF",
+    "expected_primary_point_keywords": ["内部网关协议RIP/OSPF", "RIP", "OSPF"],
+    "expected_weakness_type": "confusion_gap",
+    "expected_observed_correct": false,
+    "expected_profile_patch": {
+      "weak_points": ["内部网关协议RIP/OSPF"],
+      "misconceptions": ["混淆RIP与OSPF"],
+      "resource_preference": []
+    }
+  },
+  {
+    "case_id": "dns_unknown_030",
+    "paper_module": ["Dialogue-KT", "LLM-KT"],
+    "question": "DNS 递归查询和迭代查询有什么区别？本地域名服务器通常扮演什么角色？",
+    "student_answer": "这个我记不清了，递归和迭代我总分不清。",
+    "expected_primary_point": "DNS",
+    "expected_primary_point_keywords": ["DNS"],
+    "expected_weakness_type": "direct_gap",
+    "expected_observed_correct": false,
+    "expected_profile_patch": {
+      "weak_points": ["DNS"],
+      "misconceptions": ["基础概念未激活"],
+      "resource_preference": []
+    }
+  },
+  {
+    "case_id": "tree_order_confusion_031",
+    "paper_module": ["Dialogue-KT", "LLM-KT"],
+    "question": "后序遍历和中序遍历分别是什么顺序？",
+    "student_answer": "后序应该是根左右，中序是左右根。",
+    "expected_primary_point": "二叉树遍历",
+    "expected_primary_point_keywords": ["二叉树遍历"],
+    "expected_weakness_type": "confusion_gap",
+    "expected_observed_correct": false,
+    "expected_profile_patch": {
+      "weak_points": ["二叉树遍历"],
+      "misconceptions": ["混淆二叉树遍历顺序"],
+      "resource_preference": []
+    }
+  },
+  {
+    "case_id": "kmp_unknown_032",
+    "paper_module": ["Dialogue-KT", "LLM-KT"],
+    "question": "为什么 KMP 在失配时可以不回退主串指针？",
+    "student_answer": "这个我不会，KMP 我基本忘了。",
+    "expected_primary_point": "KMP模式匹配",
+    "expected_primary_point_keywords": ["KMP模式匹配", "KMP"],
+    "expected_weakness_type": "direct_gap",
+    "expected_observed_correct": false,
+    "expected_profile_patch": {
+      "weak_points": ["KMP模式匹配"],
+      "misconceptions": ["基础概念未激活"],
+      "resource_preference": []
+    }
+  },
+  {
+    "case_id": "shortest_path_correct_033",
+    "paper_module": ["Dialogue-KT", "KnowLP"],
+    "question": "Dijkstra 和 Floyd 各自的使用范围是什么？",
+    "student_answer": "Dijkstra 适合单源最短路径且通常要求边权非负，Floyd 适合求任意两点间最短路径。",
+    "expected_primary_point": "最短路径",
+    "expected_primary_point_keywords": ["最短路径", "Dijkstra", "Floyd"],
+    "expected_weakness_type": "direct_gap",
+    "expected_observed_correct": true,
+    "expected_profile_patch": {
+      "weak_points": [],
+      "misconceptions": [],
+      "resource_preference": []
+    }
+  },
+  {
+    "case_id": "hash_correct_034",
+    "paper_module": ["Dialogue-KT", "LLM-KT"],
+    "question": "什么是哈希表的装填因子？装填因子过高会带来什么影响？",
+    "student_answer": "装填因子是表中记录数与表长之比，过高通常会增加冲突概率，导致查找效率下降。",
+    "expected_primary_point": "哈希表",
+    "expected_primary_point_keywords": ["哈希表"],
+    "expected_weakness_type": "direct_gap",
+    "expected_observed_correct": true,
+    "expected_profile_patch": {
+      "weak_points": [],
+      "misconceptions": [],
+      "resource_preference": []
+    }
+  },
+  {
+    "case_id": "profile_textbook_steps_035",
+    "paper_module": ["User Profile with LLMs", "TutorLLM", "Scaffolding Review"],
+    "question": "我总把 OSI 和 TCP/IP 模型的分层记混，最好按教材页一步一步讲，我每天晚上能学 1 小时。",
+    "student_answer": "我尤其分不清会话层、表示层到 TCP/IP 里该放哪，最好照着教材页慢慢拆。",
+    "expected_primary_point": "OSI/RM与TCP/IP模型",
+    "expected_primary_point_keywords": ["OSI/RM与TCP/IP模型", "TCP/IP模型", "OSI"],
+    "expected_weakness_type": "confusion_gap",
+    "expected_observed_correct": false,
+    "expected_profile_patch": {
+      "weak_points": ["OSI/RM与TCP/IP模型"],
+      "misconceptions": ["混淆OSI与TCP/IP分层"],
+      "resource_preference": ["textbook_page", "step_by_step"],
+      "learning_pace": "每天晚上能学1小时"
+    }
+  }
+]

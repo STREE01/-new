@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1407 823" preserveAspectRatio="none">
+  <g
+    fill="none"
+    stroke="#3a322b"
+    stroke-width="2.8"
+    stroke-linecap="square"
+    stroke-linejoin="round"
+    shape-rendering="geometricPrecision"
+  >
+    <g id="corner-cluster">
+      <path d="M 26 18 H 136" />
+      <path d="M 26 18 V 128" />
+
+      <path d="M 26 42 H 74 V 90 H 26" />
+      <path d="M 74 18 V 66 H 122 V 18" />
+      <path d="M 98 66 V 114 H 50" />
+
+      <path d="M 136 18 V 42 H 168 V 18" />
+      <path d="M 26 128 H 50 V 160 H 26" />
+
+      <path d="M 168 18 H 228" />
+      <path d="M 26 160 V 226" />
+    </g>
+
+    <g transform="translate(1407 0) scale(-1 1)">
+      <use href="#corner-cluster" />
+    </g>
+
+    <g transform="translate(0 823) scale(1 -1)">
+      <use href="#corner-cluster" />
+    </g>
+
+    <g transform="translate(1407 823) scale(-1 -1)">
+      <use href="#corner-cluster" />
+    </g>
+
+    <path d="M 228 18 H 1179" />
+    <path d="M 228 805 H 1179" />
+
+    <path d="M 26 226 V 597" />
+    <path d="M 1381 226 V 597" />
+
+    <path d="M 26 597 H 50 V 629 H 26" />
+    <path d="M 1381 597 H 1357 V 629 H 1381" />
+
+    <path d="M 26 629 V 760" />
+    <path d="M 1381 629 V 760" />
+  </g>
+</svg>

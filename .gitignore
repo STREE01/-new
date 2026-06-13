@@ -1,0 +1,37 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Node / frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.npm-cache/
+
+# Runtime outputs
+data/
+output/
+tmp/
+logs/
+*.log
+server/*stdout.log
+server/*stderr.log
+frontend/*stdout.log
+frontend/*stderr.log
+
+# Local env
+.env
+.env.local
+
+# Local design / debug assets
+.codex-*.png

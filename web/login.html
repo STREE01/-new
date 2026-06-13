@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>登录 - EduForge408</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body class="auth-scene">
+    <main class="auth-stage">
+      <section class="auth-scroll-shell">
+        <div class="auth-scroll-frame">
+          <div class="auth-scroll-corner auth-scroll-corner-tl"></div>
+          <div class="auth-scroll-corner auth-scroll-corner-tr"></div>
+          <div class="auth-scroll-corner auth-scroll-corner-bl"></div>
+          <div class="auth-scroll-corner auth-scroll-corner-br"></div>
+          <section class="auth-scroll-brand">
+            <div class="auth-seal">Edu</div>
+            <h1>知学云卷</h1>
+            <div class="auth-brand-divider"></div>
+          </section>
+
+          <section class="auth-scroll-form">
+            <div class="auth-scroll-tabs">
+              <a class="auth-scroll-tab is-active" href="/login.html">登录</a>
+              <a class="auth-scroll-tab" href="/register.html">注册</a>
+            </div>
+
+            <div class="auth-scroll-panel">
+              <form class="auth-scroll-fields">
+                <label for="login-identity">学号 / 邮箱</label>
+                <input id="login-identity" type="text" placeholder="请输入学号或邮箱" />
+
+                <label for="login-password">密码</label>
+                <input id="login-password" type="password" placeholder="请输入密码" />
+
+                <div class="auth-scroll-row">
+                  <label class="auth-check">
+                    <input type="checkbox" checked />
+                    <span>记住我</span>
+                  </label>
+                  <a class="auth-link" href="/register.html">忘记密码</a>
+                </div>
+
+                <button type="submit" class="auth-scroll-submit">登录</button>
+              </form>
+
+              <p class="auth-switch-line">
+                <span>还没有账号？</span>
+                <a class="auth-scroll-back" href="/register.html">立即注册</a>
+              </p>
+            </div>
+          </section>
+        </div>
+      </section>
+    </main>
+    <script>
+      document.querySelector(".auth-scroll-fields").addEventListener("submit", (event) => {
+        event.preventDefault();
+        window.location.href = "/index.html";
+      });
+    </script>
+  </body>
+</html>

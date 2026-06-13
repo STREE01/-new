@@ -1,0 +1,4375 @@
+{
+  "generated_at": "2026-06-11T08:21:31+08:00",
+  "config": {
+    "cases": "D:\\xiangmu\\2026\\中国软件杯\\EduForge408\\experiments\\learner_profile_memory\\gold_cases.json",
+    "mode": "profile_llm_only"
+  },
+  "summary": {
+    "case_count": 35,
+    "ready_count": 35,
+    "metrics": {
+      "ready": {
+        "hit": 35,
+        "total": 35,
+        "accuracy": 1.0
+      },
+      "point_hit": {
+        "hit": 29,
+        "total": 35,
+        "accuracy": 0.8286
+      },
+      "correctness_hit": {
+        "hit": 35,
+        "total": 35,
+        "accuracy": 1.0
+      },
+      "weakness_type_hit": {
+        "hit": 27,
+        "total": 35,
+        "accuracy": 0.7714
+      },
+      "misconception_hit": {
+        "hit": 8,
+        "total": 35,
+        "accuracy": 0.2286
+      },
+      "resource_preference_hit": {
+        "hit": 35,
+        "total": 35,
+        "accuracy": 1.0
+      },
+      "learning_pace_hit": {
+        "hit": 34,
+        "total": 35,
+        "accuracy": 0.9714
+      }
+    }
+  },
+  "rows": [
+    {
+      "case_id": "dlgkt_tcp_confusion_001",
+      "expected": {
+        "primary_point": "TCP拥塞控制",
+        "primary_point_keywords": [
+          "TCP拥塞控制",
+          "拥塞控制"
+        ],
+        "weakness_type": "confusion_gap",
+        "observed_correct": false,
+        "profile_patch": {
+          "weak_points": [
+            "TCP拥塞控制"
+          ],
+          "misconceptions": [
+            "混淆拥塞控制和流量控制",
+            "混淆拥塞窗口和滑动窗口"
+          ],
+          "resource_preference": []
+        }
+      },
+      "predicted": {
+        "status": "ready",
+        "fallback_reason": null,
+        "dialogue_evidence": {
+          "schema": "dialogue_evidence.v1",
+          "agent": "DialogueEvidenceExtractor",
+          "mode": "llm_only",
+          "knowledge_point": "TCP拥塞控制",
+          "point_id": "计算机网络_第5章_运输层_TCP拥塞控制",
+          "subject": "计算机网络",
+          "chapter": "第5章 运输层",
+          "correctness_label": "incorrect",
+          "observed_correct": false,
+          "weakness_type": "confusion_gap",
+          "misconception": "混淆拥塞控制和流量控制",
+          "confidence": 0.9,
+          "resource_preference": [],
+          "learning_goal": null,
+          "learning_pace": null,
+          "evidence_refs": []
+        },
+        "kt_observation": {
+          "schema": "kt_observation.v1",
+          "agent": "KTObservationBuilder",
+          "point_id": "计算机网络_第5章_运输层_TCP拥塞控制",
+          "knowledge_point": "TCP拥塞控制",
+          "observed_correct": false,
+          "correctness_label": "incorrect",
+          "weakness_type": "confusion_gap",
+          "evidence_confidence": 0.9,
+          "evidence_refs": [],
+          "source": "llm_dialogue_evidence"
+        },
+        "profile_patch": {
+          "schema": "profile_patch.v1",
+          "agent": "LearnerProfileMemoryAgent",
+          "mode": "llm_only",
+          "event_id": null,
+          "created_at": "2026-06-11T08:18:18+08:00",
+          "kt_observation": {
+            "schema": "kt_observation.v1",
+            "agent": "KTObservationBuilder",
+            "point_id": "计算机网络_第5章_运输层_TCP拥塞控制",
+            "knowledge_point": "TCP拥塞控制",
+            "observed_correct": false,
+            "correctness_label": "incorrect",
+            "weakness_type": "confusion_gap",
+            "evidence_confidence": 0.9,
+            "evidence_refs": [],
+            "source": "llm_dialogue_evidence"
+          },
+          "field_updates": [
+            {
+              "field": "weak_points",
+              "value": [
+                "TCP拥塞控制"
+              ],
+              "confidence": 0.9,
+              "evidence": [],
+              "source": [
+                "Dialogue-KT",
+                "LLM-KT"
+              ],
+              "updated_at": "2026-06-11T08:18:18+08:00"
+            },
+            {
+              "field": "misconceptions",
+              "value": [
+                "混淆拥塞控制和流量控制"
+              ],
+              "confidence": 0.9,
+              "evidence": [],
+              "source": [
+                "Dialogue-KT"
+              ],
+              "updated_at": "2026-06-11T08:18:18+08:00"
+            },
+            {
+              "field": "weakness_type",
+              "value": [
+                "confusion_gap"
+              ],
+              "confidence": 0.9,
+              "evidence": [],
+              "source": [
+                "Dialogue-KT",
+                "LLM-KT"
+              ],
+              "updated_at": "2026-06-11T08:18:18+08:00"
+            }
+          ]
+        }
+      },
+      "scores": {
+        "ready": true,
+        "point_hit": true,
+        "correctness_hit": true,
+        "weakness_type_hit": true,
+        "misconception_hit": true,
+        "resource_preference_hit": true,
+        "learning_pace_hit": true
+      }
+    },
+    {
+      "case_id": "dlgkt_tcp_unknown_002",
+      "expected": {
+        "primary_point": "TCP连接管理",
+        "primary_point_keywords": [
+          "TCP连接管理",
+          "TCP"
+        ],
+        "weakness_type": "direct_gap",
+        "observed_correct": false,
+        "profile_patch": {
+          "weak_points": [
+            "TCP连接管理"
+          ],
+          "misconceptions": [
+            "基础概念未激活"
+          ],
+          "resource_preference": []
+        }
+      },
+      "predicted": {
+        "status": "ready",
+        "fallback_reason": null,
+        "dialogue_evidence": {
+          "schema": "dialogue_evidence.v1",
+          "agent": "DialogueEvidenceExtractor",
+          "mode": "llm_only",
+          "knowledge_point": "TCP连接管理",
+          "point_id": "计算机网络_第5章_运输层_TCP连接管理",
+          "subject": "计算机网络",
+          "chapter": "第5章 运输层",
+          "correctness_label": "incorrect",
+          "observed_correct": false,
+          "weakness_type": "direct_gap",
+          "misconception": "基础概念未激活",
+          "confidence": 0.9,
+          "resource_preference": [],
+          "learning_goal": null,
+          "learning_pace": null,
+          "evidence_refs": []
+        },
+        "kt_observation": {
+          "schema": "kt_observation.v1",
+          "agent": "KTObservationBuilder",
+          "point_id": "计算机网络_第5章_运输层_TCP连接管理",
+          "knowledge_point": "TCP连接管理",
+          "observed_correct": false,
+          "correctness_label": "incorrect",
+          "weakness_type": "direct_gap",
+          "evidence_confidence": 0.9,
+          "evidence_refs": [],
+          "source": "llm_dialogue_evidence"
+        },
+        "profile_patch": {
+          "schema": "profile_patch.v1",
+          "agent": "LearnerProfileMemoryAgent",
+          "mode": "llm_only",
+          "event_id": null,
+          "created_at": "2026-06-11T08:18:23+08:00",
+          "kt_observation": {
+            "schema": "kt_observation.v1",
+            "agent": "KTObservationBuilder",
+            "point_id": "计算机网络_第5章_运输层_TCP连接管理",
+            "knowledge_point": "TCP连接管理",
+            "observed_correct": false,
+            "correctness_label": "incorrect",
+            "weakness_type": "direct_gap",
+            "evidence_confidence": 0.9,
+            "evidence_refs": [],
+            "source": "llm_dialogue_evidence"
+          },
+          "field_updates": [
+            {
+              "field": "weak_points",
+              "value": [
+                "TCP连接管理"
+              ],
+              "confidence": 0.9,
+              "evidence": [],
+              "source": [
+                "Dialogue-KT",
+                "LLM-KT"
+              ],
+              "updated_at": "2026-06-11T08:18:23+08:00"
+            },
+            {
+              "field": "misconceptions",
+              "value": [
+                "基础概念未激活"
+              ],
+              "confidence": 0.9,
+              "evidence": [],
+              "source": [
+                "Dialogue-KT"
+              ],
+              "updated_at": "2026-06-11T08:18:23+08:00"
+            },
+            {
+              "field": "weakness_type",
+              "value": [
+                "direct_gap"
+              ],
+              "confidence": 0.9,
+              "evidence": [],
+              "source": [
+                "Dialogue-KT",
+                "LLM-KT"
+              ],
+              "updated_at": "2026-06-11T08:18:23+08:00"
+            }
+          ]
+        }
+      },
+      "scores": {
+        "ready": true,
+        "point_hit": true,
+        "correctness_hit": true,
+        "weakness_type_hit": true,
+        "misconception_hit": true,
+        "resource_preference_hit": true,
+        "learning_pace_hit": true
+      }
+    },
+    {
+      "case_id": "dlgkt_tree_traversal_003",
+      "expected": {
+        "primary_point": "二叉树遍历",
+        "primary_point_keywords": [
+          "二叉树遍历",
+          "二叉树"
+        ],
+        "weakness_type": "direct_gap",
+        "observed_correct": true,
+        "profile_patch": {
+          "weak_points": [],
+          "misconceptions": [],
+          "resource_preference": []
+        }
+      },
+      "predicted": {
+        "status": "ready",
+        "fallback_reason": null,
+        "dialogue_evidence": {
+          "schema": "dialogue_evidence.v1",
+          "agent": "DialogueEvidenceExtractor",
+          "mode": "llm_only",
+          "knowledge_point": "二叉树遍历",
+          "point_id": "数据结构_第5章_树和二叉树_二叉树遍历",
+          "subject": "数据结构",
+          "chapter": "第5章 树和二叉树",
+          "correctness_label": "correct",
+          "observed_correct": true,
+          "weakness_type": "none",
+          "misconception": "",
+          "confidence": 1.0,
+          "resource_preference": [],
+          "learning_goal": null,
+          "learning_pace": null,
+          "evidence_refs": []
+        },
+        "kt_observation": {
+          "schema": "kt_observation.v1",
+          "agent": "KTObservationBuilder",
+          "point_id": "数据结构_第5章_树和二叉树_二叉树遍历",
+          "knowledge_point": "二叉树遍历",
+          "observed_correct": true,
+          "correctness_label": "correct",
+          "weakness_type": "none",
+          "evidence_confidence": 1.0,
+          "evidence_refs": [],
+          "source": "llm_dialogue_evidence"
+        },
+        "profile_patch": {
+          "schema": "profile_patch.v1",
+          "agent": "LearnerProfileMemoryAgent",
+          "mode": "llm_only",
+          "event_id": null,
+          "created_at": "2026-06-11T08:18:28+08:00",
+          "kt_observation": {
+            "schema": "kt_observation.v1",
+            "agent": "KTObservationBuilder",
+            "point_id": "数据结构_第5章_树和二叉树_二叉树遍历",
+            "knowledge_point": "二叉树遍历",
+            "observed_correct": true,
+            "correctness_label": "correct",
+            "weakness_type": "none",
+            "evidence_confidence": 1.0,
+            "evidence_refs": [],
+            "source": "llm_dialogue_evidence"
+          },
+          "field_updates": []
+        }
+      },
+      "scores": {
+        "ready": true,
+        "point_hit": true,
+        "correctness_hit": true,
+        "weakness_type_hit": true,
+        "misconception_hit": false,
+        "resource_preference_hit": true,
+        "learning_pace_hit": true
+      }
+    },
+    {
+      "case_id": "dlgkt_hash_conflict_004",
+      "expected": {
+        "primary_point": "哈希表",
+        "primary_point_keywords": [
+          "哈希表"
+        ],
+        "weakness_type": "confusion_gap",
+        "observed_correct": false,
+        "profile_patch": {
+          "weak_points": [
+            "哈希表"
+          ],
+          "misconceptions": [
+            "混淆开放定址法和链地址法"
+          ],
+          "resource_preference": []
+        }
+      },
+      "predicted": {
+        "status": "ready",
+        "fallback_reason": null,
+        "dialogue_evidence": {
+          "schema": "dialogue_evidence.v1",
+          "agent": "DialogueEvidenceExtractor",
+          "mode": "llm_only",
+          "knowledge_point": "哈希表",
+          "point_id": "数据结构_第7章_查找_哈希表",
+          "subject": "数据结构",
+          "chapter": "第7章 查找",
+          "correctness_label": "incorrect",
+          "observed_correct": false,
+          "weakness_type": "confusion_gap",
+          "misconception": "混淆开放定址法和链地址法",
+          "confidence": 0.9,
+          "resource_preference": [],
+          "learning_goal": null,
+          "learning_pace": null,
+          "evidence_refs": []
+        },
+        "kt_observation": {
+          "schema": "kt_observation.v1",
+          "agent": "KTObservationBuilder",
+          "point_id": "数据结构_第7章_查找_哈希表",
+          "knowledge_point": "哈希表",
+          "observed_correct": false,
+          "correctness_label": "incorrect",
+          "weakness_type": "confusion_gap",
+          "evidence_confidence": 0.9,
+          "evidence_refs": [],
+          "source": "llm_dialogue_evidence"
+        },
+        "profile_patch": {
+          "schema": "profile_patch.v1",
+          "agent": "LearnerProfileMemoryAgent",
+          "mode": "llm_only",
+          "event_id": null,
+          "created_at": "2026-06-11T08:18:33+08:00",
+          "kt_observation": {
+            "schema": "kt_observation.v1",
+            "agent": "KTObservationBuilder",
+            "point_id": "数据结构_第7章_查找_哈希表",
+            "knowledge_point": "哈希表",
+            "observed_correct": false,
+            "correctness_label": "incorrect",
+            "weakness_type": "confusion_gap",
+            "evidence_confidence": 0.9,
+            "evidence_refs": [],
+            "source": "llm_dialogue_evidence"
+          },
+          "field_updates": [
+            {
+              "field": "weak_points",
+              "value": [
+                "哈希表"
+              ],
+              "confidence": 0.9,
+              "evidence": [],
+              "source": [
+                "Dialogue-KT",
+                "LLM-KT"
+              ],
+              "updated_at": "2026-06-11T08:18:33+08:00"
+            },
+            {
+              "field": "misconceptions",
+              "value": [
+                "混淆开放定址法和链地址法"
+              ],
+              "confidence": 0.9,
+              "evidence": [],
+              "source": [
+                "Dialogue-KT"
+              ],
+              "updated_at": "2026-06-11T08:18:33+08:00"
+            },
+            {
+              "field": "weakness_type",
+              "value": [
+                "confusion_gap"
+              ],
+              "confidence": 0.9,
+              "evidence": [],
+              "source": [
+                "Dialogue-KT",
+                "LLM-KT"
+              ],
+              "updated_at": "2026-06-11T08:18:33+08:00"
+            }
+          ]
+        }
+      },
+      "scores": {
+        "ready": true,
+        "point_hit": true,
+        "correctness_hit": true,
+        "weakness_type_hit": true,
+        "misconception_hit": true,
+        "resource_preference_hit": true,
+        "learning_pace_hit": true
+      }
+    },
+    {
+      "case_id": "dlgkt_routing_confusion_005",
+      "expected": {
+        "primary_point": "路由选择",
+        "primary_point_keywords": [
+          "路由选择",
+          "内部网关协议RIP/OSPF"
+        ],
+        "weakness_type": "confusion_gap",
+        "observed_correct": false,
+        "profile_patch": {
+          "weak_points": [
+            "路由选择"
+          ],
+          "misconceptions": [
+            "混淆距离向量和链路状态"
+          ],
+          "resource_preference": []
+        }
+      },
+      "predicted": {
+        "status": "ready",
+        "fallback_reason": null,
+        "dialogue_evidence": {
+          "schema": "dialogue_evidence.v1",
+          "agent": "DialogueEvidenceExtractor",
+          "mode": "llm_only",
+          "knowledge_point": "内部网关协议RIP/OSPF",
+          "point_id": "计算机网络_第4章_网络层_内部网关协议RIP_OSPF",
+          "subject": "计算机网络",
+          "chapter": "第4章 网络层",
+          "correctness_label": "incorrect",
+          "observed_correct": false,
+          "weakness_type": "confusion_gap",
+          "misconception": "混淆距离向量和链路状态算法",
+          "confidence": 0.9,
+          "resource_preference": [],
+          "learning_goal": null,
+          "learning_pace": null,
+          "evidence_refs": []
+        },
+        "kt_observation": {
+          "schema": "kt_observation.v1",
+          "agent": "KTObservationBuilder",
+          "point_id": "计算机网络_第4章_网络层_内部网关协议RIP_OSPF",
+          "knowledge_point": "内部网关协议RIP/OSPF",
+          "observed_correct": false,
+          "correctness_label": "incorrect",
+          "weakness_type": "confusion_gap",
+          "evidence_confidence": 0.9,
+          "evidence_refs": [],
+          "source": "llm_dialogue_evidence"
+        },
+        "profile_patch": {
+          "schema": "profile_patch.v1",
+          "agent": "LearnerProfileMemoryAgent",
+          "mode": "llm_only",
+          "event_id": null,
+          "created_at": "2026-06-11T08:18:38+08:00",
+          "kt_observation": {
+            "schema": "kt_observation.v1",
+            "agent": "KTObservationBuilder",
+            "point_id": "计算机网络_第4章_网络层_内部网关协议RIP_OSPF",
+            "knowledge_point": "内部网关协议RIP/OSPF",
+            "observed_correct": false,
+            "correctness_label": "incorrect",
+            "weakness_type": "confusion_gap",
+            "evidence_confidence": 0.9,
+            "evidence_refs": [],
+            "source": "llm_dialogue_evidence"
+          },
+          "field_updates": [
+            {
+              "field": "weak_points",
+              "value": [
+                "内部网关协议RIP/OSPF"
+              ],
+              "confidence": 0.9,
+              "evidence": [],
+              "source": [
+                "Dialogue-KT",
+                "LLM-KT"
+              ],
+              "updated_at": "2026-06-11T08:18:38+08:00"
+            },
+            {
+              "field": "misconceptions",
+              "value": [
+                "混淆距离向量和链路状态算法"
+              ],
+              "confidence": 0.9,
+              "evidence": [],
+              "source": [
+                "Dialogue-KT"
+              ],
+              "updated_at": "2026-06-11T08:18:38+08:00"
+            },
+            {
+              "field": "weakness_type",
+              "value": [
+                "confusion_gap"
+              ],
+              "confidence": 0.9,
+              "evidence": [],
+              "source": [
+                "Dialogue-KT",
+                "LLM-KT"
+              ],
+              "updated_at": "2026-06-11T08:18:38+08:00"
+            }
+          ]
+        }
+      },
+      "scores": {
+        "ready": true,
+        "point_hit": true,
+        "correctness_hit": true,
+        "weakness_type_hit": true,
+        "misconception_hit": false,
+        "resource_preference_hit": true,
+        "learning_pace_hit": true
+      }
+    },
+    {
+      "case_id": "profile_pref_006",
+      "expected": {
+        "primary_point": "TCP拥塞控制",
+        "primary_point_keywords": [
+          "TCP拥塞控制",
+          "TCP滑动窗口",
+          "TCP"
+        ],
+        "weakness_type": "confusion_gap",
+        "observed_correct": false,
+        "profile_patch": {
+          "weak_points": [
+            "TCP拥塞控制"
+          ],
+          "misconceptions": [
+            "混淆拥塞窗口和接收窗口"
+          ],
+          "resource_preference": [
+            "example_explanation",
+            "visual_explanation"
+          ],
+          "learning_pace": "每天 2 小时",
+          "learning_goal": "准备408，先补TCP拥塞控制"
+        }
+      },
+      "predicted": {
+        "status": "ready",
+        "fallback_reason": null,
+        "dialogue_evidence": {
+          "schema": "dialogue_evidence.v1",
+          "agent": "DialogueEvidenceExtractor",
+          "mode": "llm_only",
+          "knowledge_point": "TCP拥塞控制",
+          "point_id": "计算机网络_第5章_运输层_TCP拥塞控制",
+          "subject": "计算机网络",
+          "chapter": "第5章 运输层",
+          "correctness_label": "incorrect",
+          "observed_correct": false,
+          "weakness_type": "confusion_gap",
+          "misconception": "混淆拥塞窗口和接收窗口",
+          "confidence": 0.9,
+          "resource_preference": [
+            "example_explanation",
+            "visual_explanation"
+          ],
+          "learning_goal": "准备408，先补TCP拥塞控制",
+          "learning_pace": "每天能学2小时",
+          "evidence_refs": [
+            "kp::计算机网络_第5章_运输层_TCP拥塞控制"
+          ]
+        },
+        "kt_observation": {
+          "schema": "kt_observation.v1",
+          "agent": "KTObservationBuilder",
+          "point_id": "计算机网络_第5章_运输层_TCP拥塞控制",
+          "knowledge_point": "TCP拥塞控制",
+          "observed_correct": false,
+          "correctness_label": "incorrect",
+          "weakness_type": "confusion_gap",
+          "evidence_confidence": 0.9,
+          "evidence_refs": [
+            "kp::计算机网络_第5章_运输层_TCP拥塞控制"
+          ],
+          "source": "llm_dialogue_evidence"
+        },
+        "profile_patch": {
+          "schema": "profile_patch.v1",
+          "agent": "LearnerProfileMemoryAgent",
+          "mode": "llm_only",
+          "event_id": null,
+          "created_at": "2026-06-11T08:18:45+08:00",
+          "kt_observation": {
+            "schema": "kt_observation.v1",
+            "agent": "KTObservationBuilder",
+            "point_id": "计算机网络_第5章_运输层_TCP拥塞控制",
+            "knowledge_point": "TCP拥塞控制",
+            "observed_correct": false,
+            "correctness_label": "incorrect",
+            "weakness_type": "confusion_gap",
+            "evidence_confidence": 0.9,
+            "evidence_refs": [
+              "kp::计算机网络_第5章_运输层_TCP拥塞控制"
+            ],
+            "source": "llm_dialogue_evidence"
+          },
+          "field_updates": [
+            {
+              "field": "weak_points",
+              "value": [
+                "TCP拥塞控制"
+              ],
+              "confidence": 0.9,
+              "evidence": [
+                "kp::计算机网络_第5章_运输层_TCP拥塞控制"
+              ],
+              "source": [
+                "Dialogue-KT",
+                "LLM-KT"
+              ],
+              "updated_at": "2026-06-11T08:18:45+08:00"
+            },
+            {
+              "field": "misconceptions",
+              "value": [
+                "混淆拥塞窗口和接收窗口"
+              ],
+              "confidence": 0.9,
+              "evidence": [
+                "kp::计算机网络_第5章_运输层_TCP拥塞控制"
+              ],
+              "source": [
+                "Dialogue-KT"
+              ],
+              "updated_at": "2026-06-11T08:18:45+08:00"
+            },
+            {
+              "field": "weakness_type",
+              "value": [
+                "confusion_gap"
+              ],
+              "confidence": 0.9,
+              "evidence": [
+                "kp::计算机网络_第5章_运输层_TCP拥塞控制"
+              ],
+              "source": [
+                "Dialogue-KT",
+                "LLM-KT"
+              ],
+              "updated_at": "2026-06-11T08:18:45+08:00"
+            },
+            {
+              "field": "resource_preference",
+              "value": [
+                "example_explanation",
+                "visual_explanation"
+              ],
+              "confidence": 0.78,
+              "evidence": [
+                "kp::计算机网络_第5章_运输层_TCP拥塞控制"
+              ],
+              "source": [
+                "User Profile with LLMs",
+                "TutorLLM"
+              ],
+              "updated_at": "2026-06-11T08:18:45+08:00"
+            },
+            {
+              "field": "learning_goal",
+              "value": "准备408，先补TCP拥塞控制",
+              "confidence": 0.74,
+              "evidence": [
+                "kp::计算机网络_第5章_运输层_TCP拥塞控制"
+              ],
+              "source": [
+                "Goal-driven PLPP"
+              ],
+              "updated_at": "2026-06-11T08:18:45+08:00"
+            },
+            {
+              "field": "learning_pace",
+              "value": "每天能学2小时",
+              "confidence": 0.8,
+              "evidence": [
+                "kp::计算机网络_第5章_运输层_TCP拥塞控制"
+              ],
+              "source": [
+                "User Profile with LLMs"
+              ],
+              "updated_at": "2026-06-11T08:18:45+08:00"
+            }
+          ]
+        }
+      },
+      "scores": {
+        "ready": true,
+        "point_hit": true,
+        "correctness_hit": true,
+        "weakness_type_hit": true,
+        "misconception_hit": true,
+        "resource_preference_hit": true,
+        "learning_pace_hit": false
+      }
+    },
+    {
+      "case_id": "goal_path_007",
+      "expected": {
+        "primary_point": "TCP连接管理",
+        "primary_point_keywords": [
+          "TCP连接管理",
+          "TCP拥塞控制",
+          "路由选择",
+          "TCP"
+        ],
+        "weakness_type": "confusion_gap",
+        "observed_correct": false,
+        "profile_patch": {
+          "weak_points": [
+            "TCP连接管理",
+            "TCP拥塞控制",
+            "路由选择"
+          ],
+          "learning_goal": "两周内把运输层和网络层选择题正确率提到80%",
+          "misconceptions": [
+            "TCP连接管理和拥塞控制混淆"
+          ],
+          "resource_preference": []
+        }
+      },
+      "predicted": {
+        "status": "ready",
+        "fallback_reason": null,
+        "dialogue_evidence": {
+          "schema": "dialogue_evidence.v1",
+          "agent": "DialogueEvidenceExtractor",
+          "mode": "llm_only",
+          "knowledge_point": "TCP",
+          "point_id": "计算机网络_第5章_运输层_TCP",
+          "subject": "计算机网络",
+          "chapter": "第5章 运输层",
+          "correctness_label": "incorrect",
+          "observed_correct": false,
+          "weakness_type": "confusion_gap",
+          "misconception": "TCP连接管理和拥塞控制混淆",
+          "confidence": 0.9,
+          "resource_preference": [],
+          "learning_goal": "两周后复习计算机网络，目标是把运输层和网络层选择题正确率提到80%",
+          "learning_pace": null,
+          "evidence_refs": []
+        },
+        "kt_observation": {
+          "schema": "kt_observation.v1",
+          "agent": "KTObservationBuilder",
+          "point_id": "计算机网络_第5章_运输层_TCP",
+          "knowledge_point": "TCP",
+          "observed_correct": false,
+          "correctness_label": "incorrect",
+          "weakness_type": "confusion_gap",
+          "evidence_confidence": 0.9,
+          "evidence_refs": [],
+          "source": "llm_dialogue_evidence"
+        },
+        "profile_patch": {
+          "schema": "profile_patch.v1",
+          "agent": "LearnerProfileMemoryAgent",
+          "mode": "llm_only",
+          "event_id": null,
+          "created_at": "2026-06-11T08:18:51+08:00",
+          "kt_observation": {
+            "schema": "kt_observation.v1",
+            "agent": "KTObservationBuilder",
+            "point_id": "计算机网络_第5章_运输层_TCP",
+            "knowledge_point": "TCP",
+            "observed_correct": false,
+            "correctness_label": "incorrect",
+            "weakness_type": "confusion_gap",
+            "evidence_confidence": 0.9,
+            "evidence_refs": [],
+            "source": "llm_dialogue_evidence"
+          },
+          "field_updates": [
+            {
+              "field": "weak_points",
+              "value": [
+                "TCP"
+              ],
+              "confidence": 0.9,
+              "evidence": [],
+              "source": [
+                "Dialogue-KT",
+                "LLM-KT"
+              ],
+              "updated_at": "2026-06-11T08:18:51+08:00"
+            },
+            {
+              "field": "misconceptions",
+              "value": [
+                "TCP连接管理和拥塞控制混淆"
+              ],
+              "confidence": 0.9,
+              "evidence": [],
+              "source": [
+                "Dialogue-KT"
+              ],
+              "updated_at": "2026-06-11T08:18:51+08:00"
+            },
+            {
+              "field": "weakness_type",
+              "value": [
+                "confusion_gap"
+              ],
+              "confidence": 0.9,
+              "evidence": [],
+              "source": [
+                "Dialogue-KT",
+                "LLM-KT"
+              ],
+              "updated_at": "2026-06-11T08:18:51+08:00"
+            },
+            {
+              "field": "learning_goal",
+              "value": "两周后复习计算机网络，目标是把运输层和网络层选择题正确率提到80%",
+              "confidence": 0.74,
+              "evidence": [],
+              "source": [
+                "Goal-driven PLPP"
+              ],
+              "updated_at": "2026-06-11T08:18:51+08:00"
+            }
+          ]
+        }
+      },
+      "scores": {
+        "ready": true,
+        "point_hit": true,
+        "correctness_hit": true,
+        "weakness_type_hit": true,
+        "misconception_hit": true,
+        "resource_preference_hit": true,
+        "learning_pace_hit": true
+      }
+    },
+    {
+      "case_id": "algo_complexity_008",
+      "expected": {
+        "primary_point": "算法复杂度",
+        "primary_point_keywords": [
+          "算法复杂度",
+          "排序稳定性与复杂度"
+        ],
+        "weakness_type": "concept_gap",
+        "observed_correct": false,
+        "profile_patch": {
+          "weak_points": [
+            "算法复杂度"
+          ],
+          "misconceptions": [
+            "混淆复杂度增长关系"
+          ],
+          "resource_preference": []
+        }
+      },
+      "predicted": {
+        "status": "ready",
+        "fallback_reason": null,
+        "dialogue_evidence": {
+          "schema": "dialogue_evidence.v1",
+          "agent": "DialogueEvidenceExtractor",
+          "mode": "llm_only",
+          "knowledge_point": "排序稳定性与复杂度",
+          "point_id": "数据结构_第8章_排序_排序稳定性与复杂度",
+          "subject": "数据结构",
+          "chapter": "第8章 排序",
+          "correctness_label": "incorrect",
+          "observed_correct": false,
+          "weakness_type": "concept_gap",
+          "misconception": "混淆复杂度增长关系",
+          "confidence": 0.9,
+          "resource_preference": [],
+          "learning_goal": null,
+          "learning_pace": null,
+          "evidence_refs": []
+        },
+        "kt_observation": {
+          "schema": "kt_observation.v1",
+          "agent": "KTObservationBuilder",
+          "point_id": "数据结构_第8章_排序_排序稳定性与复杂度",
+          "knowledge_point": "排序稳定性与复杂度",
+          "observed_correct": false,
+          "correctness_label": "incorrect",
+          "weakness_type": "concept_gap",
+          "evidence_confidence": 0.9,
+          "evidence_refs": [],
+          "source": "llm_dialogue_evidence"
+        },
+        "profile_patch": {
+          "schema": "profile_patch.v1",
+          "agent": "LearnerProfileMemoryAgent",
+          "mode": "llm_only",
+          "event_id": null,
+          "created_at": "2026-06-11T08:18:56+08:00",
+          "kt_observation": {
+            "schema": "kt_observation.v1",
+            "agent": "KTObservationBuilder",
+            "point_id": "数据结构_第8章_排序_排序稳定性与复杂度",
+            "knowledge_point": "排序稳定性与复杂度",
+            "observed_correct": false,
+            "correctness_label": "incorrect",
+            "weakness_type": "concept_gap",
+            "evidence_confidence": 0.9,
+            "evidence_refs": [],
+            "source": "llm_dialogue_evidence"
+          },
+          "field_updates": [
+            {
+              "field": "weak_points",
+              "value": [
+                "排序稳定性与复杂度"
+              ],
+              "confidence": 0.9,
+              "evidence": [],
+              "source": [
+                "Dialogue-KT",
+                "LLM-KT"
+              ],
+              "updated_at": "2026-06-11T08:18:56+08:00"
+            },
+            {
+              "field": "misconceptions",
+              "value": [
+                "混淆复杂度增长关系"
+              ],
+              "confidence": 0.9,
+              "evidence": [],
+              "source": [
+                "Dialogue-KT"
+              ],
+              "updated_at": "2026-06-11T08:18:56+08:00"
+            },
+            {
+              "field": "weakness_type",
+              "value": [
+                "concept_gap"
+              ],
+              "confidence": 0.9,
+              "evidence": [],
+              "source": [
+                "Dialogue-KT",
+                "LLM-KT"
+              ],
+              "updated_at": "2026-06-11T08:18:56+08:00"
+            }
+          ]
+        }
+      },
+      "scores": {
+        "ready": true,
+        "point_hit": true,
+        "correctness_hit": true,
+        "weakness_type_hit": true,
+        "misconception_hit": true,
+        "resource_preference_hit": true,
+        "learning_pace_hit": true
+      }
+    },
+    {
+      "case_id": "seq_list_vs_linked_009",
+      "expected": {
+        "primary_point": "顺序表",
+        "primary_point_keywords": [
+          "顺序表",
+          "单链表"
+        ],
+        "weakness_type": "confusion_gap",
+        "observed_correct": false,
+        "profile_patch": {
+          "weak_points": [
+            "顺序表"
+          ],
+          "misconceptions": [
+            "混淆顺序表和单链表"
+          ],
+          "resource_preference": []
+        }
+      },
+      "predicted": {
+        "status": "ready",
+        "fallback_reason": null,
+        "dialogue_evidence": {
+          "schema": "dialogue_evidence.v1",
+          "agent": "DialogueEvidenceExtractor",
+          "mode": "llm_only",
+          "knowledge_point": "顺序表",
+          "point_id": "数据结构_第2章_线性表_顺序表",
+          "subject": "数据结构",
+          "chapter": "第2章 线性表",
+          "correctness_label": "incorrect",
+          "observed_correct": false,
+          "weakness_type": "concept_gap",
+          "misconception": "误解顺序表插入删除操作",
+          "confidence": 0.9,
+          "resource_preference": [],
+          "learning_goal": null,
+          "learning_pace": null,
+          "evidence_refs": []
+        },
+        "kt_observation": {
+          "schema": "kt_observation.v1",
+          "agent": "KTObservationBuilder",
+          "point_id": "数据结构_第2章_线性表_顺序表",
+          "knowledge_point": "顺序表",
+          "observed_correct": false,
+          "correctness_label": "incorrect",
+          "weakness_type": "concept_gap",
+          "evidence_confidence": 0.9,
+          "evidence_refs": [],
+          "source": "llm_dialogue_evidence"
+        },
+        "profile_patch": {
+          "schema": "profile_patch.v1",
+          "agent": "LearnerProfileMemoryAgent",
+          "mode": "llm_only",
+          "event_id": null,
+          "created_at": "2026-06-11T08:19:01+08:00",
+          "kt_observation": {
+            "schema": "kt_observation.v1",
+            "agent": "KTObservationBuilder",
+            "point_id": "数据结构_第2章_线性表_顺序表",
+            "knowledge_point": "顺序表",
+            "observed_correct": false,
+            "correctness_label": "incorrect",
+            "weakness_type": "concept_gap",
+            "evidence_confidence": 0.9,
+            "evidence_refs": [],
+            "source": "llm_dialogue_evidence"
+          },
+          "field_updates": [
+            {
+              "field": "weak_points",
+              "value": [
+                "顺序表"
+              ],
+              "confidence": 0.9,
+              "evidence": [],
+              "source": [
+                "Dialogue-KT",
+                "LLM-KT"
+              ],
+              "updated_at": "2026-06-11T08:19:01+08:00"
+            },
+            {
+              "field": "misconceptions",
+              "value": [
+                "误解顺序表插入删除操作"
+              ],
+              "confidence": 0.9,
+              "evidence": [],
+              "source": [
+                "Dialogue-KT"
+              ],
+              "updated_at": "2026-06-11T08:19:01+08:00"
+            },
+            {
+              "field": "weakness_type",
+              "value": [
+                "concept_gap"
+              ],
+              "confidence": 0.9,
+              "evidence": [],
+              "source": [
+                "Dialogue-KT",
+                "LLM-KT"
+              ],
+              "updated_at": "2026-06-11T08:19:01+08:00"
+            }
+          ]
+        }
+      },
+      "scores": {
+        "ready": true,
+        "point_hit": true,
+        "correctness_hit": true,
+        "weakness_type_hit": false,
+        "misconception_hit": false,
+        "resource_preference_hit": true,
+        "learning_pace_hit": true
+      }
+    },
+    {
+      "case_id": "linked_head_insert_010",
+      "expected": {
+        "primary_point": "单链表",
+        "primary_point_keywords": [
+          "单链表"
+        ],
+        "weakness_type": "concept_gap",
+        "observed_correct": false,
+        "profile_patch": {
+          "weak_points": [
+            "单链表"
+          ],
+          "misconceptions": [
+            "误解头插法指针变化"
+          ],
+          "resource_preference": []
+        }
+      },
+      "predicted": {
+        "status": "ready",
+        "fallback_reason": null,
+        "dialogue_evidence": {
+          "schema": "dialogue_evidence.v1",
+          "agent": "DialogueEvidenceExtractor",
+          "mode": "llm_only",
+          "knowledge_point": "单链表",
+          "point_id": "数据结构_第2章_线性表_单链表",
+          "subject": "数据结构",
+          "chapter": "第2章 线性表",
+          "correctness_label": "incorrect",
+          "observed_correct": false,
+          "weakness_type": "concept_gap",
+          "misconception": "误解头插法时间复杂度",
+          "confidence": 0.9,
+          "resource_preference": [],
+          "learning_goal": null,
+          "learning_pace": null,
+          "evidence_refs": []
+        },
+        "kt_observation": {
+          "schema": "kt_observation.v1",
+          "agent": "KTObservationBuilder",
+          "point_id": "数据结构_第2章_线性表_单链表",
+          "knowledge_point": "单链表",
+          "observed_correct": false,
+          "correctness_label": "incorrect",
+          "weakness_type": "concept_gap",
+          "evidence_confidence": 0.9,
+          "evidence_refs": [],
+          "source": "llm_dialogue_evidence"
+        },
+        "profile_patch": {
+          "schema": "profile_patch.v1",
+          "agent": "LearnerProfileMemoryAgent",
+          "mode": "llm_only",
+          "event_id": null,
+          "created_at": "2026-06-11T08:19:05+08:00",
+          "kt_observation": {
+            "schema": "kt_observation.v1",
+            "agent": "KTObservationBuilder",
+            "point_id": "数据结构_第2章_线性表_单链表",
+            "knowledge_point": "单链表",
+            "observed_correct": false,
+            "correctness_label": "incorrect",
+            "weakness_type": "concept_gap",
+            "evidence_confidence": 0.9,
+            "evidence_refs": [],
+            "source": "llm_dialogue_evidence"
+          },
+          "field_updates": [
+            {
+              "field": "weak_points",
+              "value": [
+                "单链表"
+              ],
+              "confidence": 0.9,
+              "evidence": [],
+              "source": [
+                "Dialogue-KT",
+                "LLM-KT"
+              ],
+              "updated_at": "2026-06-11T08:19:05+08:00"
+            },
+            {
+              "field": "misconceptions",
+              "value": [
+                "误解头插法时间复杂度"
+              ],
+              "confidence": 0.9,
+              "evidence": [],
+              "source": [
+                "Dialogue-KT"
+              ],
+              "updated_at": "2026-06-11T08:19:05+08:00"
+            },
+            {
+              "field": "weakness_type",
+              "value": [
+                "concept_gap"
+              ],
+              "confidence": 0.9,
+              "evidence": [],
+              "source": [
+                "Dialogue-KT",
+                "LLM-KT"
+              ],
+              "updated_at": "2026-06-11T08:19:05+08:00"
+            }
+          ]
+        }
+      },
+      "scores": {
+        "ready": true,
+        "point_hit": true,
+        "correctness_hit": true,
+        "weakness_type_hit": true,
+        "misconception_hit": false,
+        "resource_preference_hit": true,
+        "learning_pace_hit": true
+      }
+    },
+    {
+      "case_id": "circular_queue_011",
+      "expected": {
+        "primary_point": "循环队列",
+        "primary_point_keywords": [
+          "循环队列"
+        ],
+        "weakness_type": "confusion_gap",
+        "observed_correct": false,
+        "profile_patch": {
+          "weak_points": [
+            "循环队列"
+          ],
+          "misconceptions": [
+            "混淆队空与队满判定"
+          ],
+          "resource_preference": []
+        }
+      },
+      "predicted": {
+        "status": "ready",
+        "fallback_reason": null,
+        "dialogue_evidence": {
+          "schema": "dialogue_evidence.v1",
+          "agent": "DialogueEvidenceExtractor",
+          "mode": "llm_only",
+          "knowledge_point": "循环队列",
+          "point_id": "数据结构_第3章_栈和队列_循环队列",
+          "subject": "数据结构",
+          "chapter": "第3章 栈和队列",
+          "correctness_label": "incorrect",
+          "observed_correct": false,
+          "weakness_type": "confusion_gap",
+          "misconception": "混淆队空和队满条件",
+          "confidence": 0.9,
+          "resource_preference": [],
+          "learning_goal": null,
+          "learning_pace": null,
+          "evidence_refs": []
+        },
+        "kt_observation": {
+          "schema": "kt_observation.v1",
+          "agent": "KTObservationBuilder",
+          "point_id": "数据结构_第3章_栈和队列_循环队列",
+          "knowledge_point": "循环队列",
+          "observed_correct": false,
+          "correctness_label": "incorrect",
+          "weakness_type": "confusion_gap",
+          "evidence_confidence": 0.9,
+          "evidence_refs": [],
+          "source": "llm_dialogue_evidence"
+        },
+        "profile_patch": {
+          "schema": "profile_patch.v1",
+          "agent": "LearnerProfileMemoryAgent",
+          "mode": "llm_only",
+          "event_id": null,
+          "created_at": "2026-06-11T08:19:10+08:00",
+          "kt_observation": {
+            "schema": "kt_observation.v1",
+            "agent": "KTObservationBuilder",
+            "point_id": "数据结构_第3章_栈和队列_循环队列",
+            "knowledge_point": "循环队列",
+            "observed_correct": false,
+            "correctness_label": "incorrect",
+            "weakness_type": "confusion_gap",
+            "evidence_confidence": 0.9,
+            "evidence_refs": [],
+            "source": "llm_dialogue_evidence"
+          },
+          "field_updates": [
+            {
+              "field": "weak_points",
+              "value": [
+                "循环队列"
+              ],
+              "confidence": 0.9,
+              "evidence": [],
+              "source": [
+                "Dialogue-KT",
+                "LLM-KT"
+              ],
+              "updated_at": "2026-06-11T08:19:10+08:00"
+            },
+            {
+              "field": "misconceptions",
+              "value": [
+                "混淆队空和队满条件"
+              ],
+              "confidence": 0.9,
+              "evidence": [],
+              "source": [
+                "Dialogue-KT"
+              ],
+              "updated_at": "2026-06-11T08:19:10+08:00"
+            },
+            {
+              "field": "weakness_type",
+              "value": [
+                "confusion_gap"
+              ],
+              "confidence": 0.9,
+              "evidence": [],
+              "source": [
+                "Dialogue-KT",
+                "LLM-KT"
+              ],
+              "updated_at": "2026-06-11T08:19:10+08:00"
+            }
+          ]
+        }
+      },
+      "scores": {
+        "ready": true,
+        "point_hit": true,
+        "correctness_hit": true,
+        "weakness_type_hit": true,
+        "misconception_hit": false,
+        "resource_preference_hit": true,
+        "learning_pace_hit": true
+      }
+    },
+    {
+      "case_id": "kmp_next_012",
+      "expected": {
+        "primary_point": "KMP模式匹配",
+        "primary_point_keywords": [
+          "KMP模式匹配",
+          "KMP"
+        ],
+        "weakness_type": "concept_gap",
+        "observed_correct": false,
+        "profile_patch": {
+          "weak_points": [
+            "KMP模式匹配"
+          ],
+          "misconceptions": [
+            "误解next数组作用"
+          ],
+          "resource_preference": []
+        }
+      },
+      "predicted": {
+        "status": "ready",
+        "fallback_reason": null,
+        "dialogue_evidence": {
+          "schema": "dialogue_evidence.v1",
+          "agent": "DialogueEvidenceExtractor",
+          "mode": "llm_only",
+          "knowledge_point": "KMP模式匹配",
+          "point_id": "数据结构_第4章_串_数组和广义表_KMP模式匹配",
+          "subject": "数据结构",
+          "chapter": "第4章 串、数组和广义表",
+          "correctness_label": "incorrect",
+          "observed_correct": false,
+          "weakness_type": "concept_gap",
+          "misconception": "误解next数组定义",
+          "confidence": 0.9,
+          "resource_preference": [],
+          "learning_goal": null,
+          "learning_pace": null,
+          "evidence_refs": []
+        },
+        "kt_observation": {
+          "schema": "kt_observation.v1",
+          "agent": "KTObservationBuilder",
+          "point_id": "数据结构_第4章_串_数组和广义表_KMP模式匹配",
+          "knowledge_point": "KMP模式匹配",
+          "observed_correct": false,
+          "correctness_label": "incorrect",
+          "weakness_type": "concept_gap",
+          "evidence_confidence": 0.9,
+          "evidence_refs": [],
+          "source": "llm_dialogue_evidence"
+        },
+        "profile_patch": {
+          "schema": "profile_patch.v1",
+          "agent": "LearnerProfileMemoryAgent",
+          "mode": "llm_only",
+          "event_id": null,
+          "created_at": "2026-06-11T08:19:16+08:00",
+          "kt_observation": {
+            "schema": "kt_observation.v1",
+            "agent": "KTObservationBuilder",
+            "point_id": "数据结构_第4章_串_数组和广义表_KMP模式匹配",
+            "knowledge_point": "KMP模式匹配",
+            "observed_correct": false,
+            "correctness_label": "incorrect",
+            "weakness_type": "concept_gap",
+            "evidence_confidence": 0.9,
+            "evidence_refs": [],
+            "source": "llm_dialogue_evidence"
+          },
+          "field_updates": [
+            {
+              "field": "weak_points",
+              "value": [
+                "KMP模式匹配"
+              ],
+              "confidence": 0.9,
+              "evidence": [],
+              "source": [
+                "Dialogue-KT",
+                "LLM-KT"
+              ],
+              "updated_at": "2026-06-11T08:19:16+08:00"
+            },
+            {
+              "field": "misconceptions",
+              "value": [
+                "误解next数组定义"
+              ],
+              "confidence": 0.9,
+              "evidence": [],
+              "source": [
+                "Dialogue-KT"
+              ],
+              "updated_at": "2026-06-11T08:19:16+08:00"
+            },
+            {
+              "field": "weakness_type",
+              "value": [
+                "concept_gap"
+              ],
+              "confidence": 0.9,
+              "evidence": [],
+              "source": [
+                "Dialogue-KT",
+                "LLM-KT"
+              ],
+              "updated_at": "2026-06-11T08:19:16+08:00"
+            }
+          ]
+        }
+      },
+      "scores": {
+        "ready": true,
+        "point_hit": true,
+        "correctness_hit": true,
+        "weakness_type_hit": true,
+        "misconception_hit": false,
+        "resource_preference_hit": true,
+        "learning_pace_hit": true
+      }
+    },
+    {
+      "case_id": "shortest_path_confusion_013",
+      "expected": {
+        "primary_point": "最短路径",
+        "primary_point_keywords": [
+          "最短路径",
+          "Dijkstra",
+          "Floyd"
+        ],
+        "weakness_type": "confusion_gap",
+        "observed_correct": false,
+        "profile_patch": {
+          "weak_points": [
+            "最短路径"
+          ],
+          "misconceptions": [
+            "混淆Dijkstra和Floyd"
+          ],
+          "resource_preference": []
+        }
+      },
+      "predicted": {
+        "status": "ready",
+        "fallback_reason": null,
+        "dialogue_evidence": {
+          "schema": "dialogue_evidence.v1",
+          "agent": "DialogueEvidenceExtractor",
+          "mode": "llm_only",
+          "knowledge_point": "最短路径",
+          "point_id": "数据结构_第6章_图_最短路径",
+          "subject": "数据结构",
+          "chapter": "第6章 图",
+          "correctness_label": "incorrect",
+          "observed_correct": false,
+          "weakness_type": "confusion_gap",
+          "misconception": "混淆Dijkstra和Floyd算法适用场景",
+          "confidence": 0.9,
+          "resource_preference": [],
+          "learning_goal": null,
+          "learning_pace": null,
+          "evidence_refs": []
+        },
+        "kt_observation": {
+          "schema": "kt_observation.v1",
+          "agent": "KTObservationBuilder",
+          "point_id": "数据结构_第6章_图_最短路径",
+          "knowledge_point": "最短路径",
+          "observed_correct": false,
+          "correctness_label": "incorrect",
+          "weakness_type": "confusion_gap",
+          "evidence_confidence": 0.9,
+          "evidence_refs": [],
+          "source": "llm_dialogue_evidence"
+        },
+        "profile_patch": {
+          "schema": "profile_patch.v1",
+          "agent": "LearnerProfileMemoryAgent",
+          "mode": "llm_only",
+          "event_id": null,
+          "created_at": "2026-06-11T08:19:20+08:00",
+          "kt_observation": {
+            "schema": "kt_observation.v1",
+            "agent": "KTObservationBuilder",
+            "point_id": "数据结构_第6章_图_最短路径",
+            "knowledge_point": "最短路径",
+            "observed_correct": false,
+            "correctness_label": "incorrect",
+            "weakness_type": "confusion_gap",
+            "evidence_confidence": 0.9,
+            "evidence_refs": [],
+            "source": "llm_dialogue_evidence"
+          },
+          "field_updates": [
+            {
+              "field": "weak_points",
+              "value": [
+                "最短路径"
+              ],
+              "confidence": 0.9,
+              "evidence": [],
+              "source": [
+                "Dialogue-KT",
+                "LLM-KT"
+              ],
+              "updated_at": "2026-06-11T08:19:20+08:00"
+            },
+            {
+              "field": "misconceptions",
+              "value": [
+                "混淆Dijkstra和Floyd算法适用场景"
+              ],
+              "confidence": 0.9,
+              "evidence": [],
+              "source": [
+                "Dialogue-KT"
+              ],
+              "updated_at": "2026-06-11T08:19:20+08:00"
+            },
+            {
+              "field": "weakness_type",
+              "value": [
+                "confusion_gap"
+              ],
+              "confidence": 0.9,
+              "evidence": [],
+              "source": [
+                "Dialogue-KT",
+                "LLM-KT"
+              ],
+              "updated_at": "2026-06-11T08:19:20+08:00"
+            }
+          ]
+        }
+      },
+      "scores": {
+        "ready": true,
+        "point_hit": true,
+        "correctness_hit": true,
+        "weakness_type_hit": true,
+        "misconception_hit": false,
+        "resource_preference_hit": true,
+        "learning_pace_hit": true
+      }
+    },
+    {
+      "case_id": "topological_critical_014",
+      "expected": {
+        "primary_point": "拓扑排序与关键路径",
+        "primary_point_keywords": [
+          "拓扑排序与关键路径",
+          "拓扑排序",
+          "关键路径"
+        ],
+        "weakness_type": "confusion_gap",
+        "observed_correct": false,
+        "profile_patch": {
+          "weak_points": [
+            "拓扑排序与关键路径"
+          ],
+          "misconceptions": [
+            "混淆拓扑排序与关键路径"
+          ],
+          "resource_preference": []
+        }
+      },
+      "predicted": {
+        "status": "ready",
+        "fallback_reason": null,
+        "dialogue_evidence": {
+          "schema": "dialogue_evidence.v1",
+          "agent": "DialogueEvidenceExtractor",
+          "mode": "llm_only",
+          "knowledge_point": "拓扑排序与关键路径",
+          "point_id": "数据结构_第6章_图_拓扑排序与关键路径",
+          "subject": "数据结构",
+          "chapter": "第6章 图",
+          "correctness_label": "incorrect",
+          "observed_correct": false,
+          "weakness_type": "confusion_gap",
+          "misconception": "混淆拓扑排序和最短路径算法",
+          "confidence": 0.9,
+          "resource_preference": [],
+          "learning_goal": null,
+          "learning_pace": null,
+          "evidence_refs": []
+        },
+        "kt_observation": {
+          "schema": "kt_observation.v1",
+          "agent": "KTObservationBuilder",
+          "point_id": "数据结构_第6章_图_拓扑排序与关键路径",
+          "knowledge_point": "拓扑排序与关键路径",
+          "observed_correct": false,
+          "correctness_label": "incorrect",
+          "weakness_type": "confusion_gap",
+          "evidence_confidence": 0.9,
+          "evidence_refs": [],
+          "source": "llm_dialogue_evidence"
+        },
+        "profile_patch": {
+          "schema": "profile_patch.v1",
+          "agent": "LearnerProfileMemoryAgent",
+          "mode": "llm_only",
+          "event_id": null,
+          "created_at": "2026-06-11T08:19:25+08:00",
+          "kt_observation": {
+            "schema": "kt_observation.v1",
+            "agent": "KTObservationBuilder",
+            "point_id": "数据结构_第6章_图_拓扑排序与关键路径",
+            "knowledge_point": "拓扑排序与关键路径",
+            "observed_correct": false,
+            "correctness_label": "incorrect",
+            "weakness_type": "confusion_gap",
+            "evidence_confidence": 0.9,
+            "evidence_refs": [],
+            "source": "llm_dialogue_evidence"
+          },
+          "field_updates": [
+            {
+              "field": "weak_points",
+              "value": [
+                "拓扑排序与关键路径"
+              ],
+              "confidence": 0.9,
+              "evidence": [],
+              "source": [
+                "Dialogue-KT",
+                "LLM-KT"
+              ],
+              "updated_at": "2026-06-11T08:19:25+08:00"
+            },
+            {
+              "field": "misconceptions",
+              "value": [
+                "混淆拓扑排序和最短路径算法"
+              ],
+              "confidence": 0.9,
+              "evidence": [],
+              "source": [
+                "Dialogue-KT"
+              ],
+              "updated_at": "2026-06-11T08:19:25+08:00"
+            },
+            {
+              "field": "weakness_type",
+              "value": [
+                "confusion_gap"
+              ],
+              "confidence": 0.9,
+              "evidence": [],
+              "source": [
+                "Dialogue-KT",
+                "LLM-KT"
+              ],
+              "updated_at": "2026-06-11T08:19:25+08:00"
+            }
+          ]
+        }
+      },
+      "scores": {
+        "ready": true,
+        "point_hit": true,
+        "correctness_hit": true,
+        "weakness_type_hit": true,
+        "misconception_hit": false,
+        "resource_preference_hit": true,
+        "learning_pace_hit": true
+      }
+    },
+    {
+      "case_id": "sorting_stability_015",
+      "expected": {
+        "primary_point": "排序稳定性与复杂度",
+        "primary_point_keywords": [
+          "排序稳定性与复杂度",
+          "排序稳定性"
+        ],
+        "weakness_type": "concept_gap",
+        "observed_correct": false,
+        "profile_patch": {
+          "weak_points": [
+            "排序稳定性与复杂度"
+          ],
+          "misconceptions": [
+            "误解稳定性定义"
+          ],
+          "resource_preference": []
+        }
+      },
+      "predicted": {
+        "status": "ready",
+        "fallback_reason": null,
+        "dialogue_evidence": {
+          "schema": "dialogue_evidence.v1",
+          "agent": "DialogueEvidenceExtractor",
+          "mode": "llm_only",
+          "knowledge_point": "排序",
+          "point_id": "数据结构_第8章_排序_排序",
+          "subject": "数据结构",
+          "chapter": "第8章 排序",
+          "correctness_label": "partial",
+          "observed_correct": false,
+          "weakness_type": "confusion_gap",
+          "misconception": "混淆冒泡排序和选择排序的稳定性",
+          "confidence": 0.9,
+          "resource_preference": [],
+          "learning_goal": null,
+          "learning_pace": null,
+          "evidence_refs": []
+        },
+        "kt_observation": {
+          "schema": "kt_observation.v1",
+          "agent": "KTObservationBuilder",
+          "point_id": "数据结构_第8章_排序_排序",
+          "knowledge_point": "排序",
+          "observed_correct": false,
+          "correctness_label": "partial",
+          "weakness_type": "confusion_gap",
+          "evidence_confidence": 0.9,
+          "evidence_refs": [],
+          "source": "llm_dialogue_evidence"
+        },
+        "profile_patch": {
+          "schema": "profile_patch.v1",
+          "agent": "LearnerProfileMemoryAgent",
+          "mode": "llm_only",
+          "event_id": null,
+          "created_at": "2026-06-11T08:19:30+08:00",
+          "kt_observation": {
+            "schema": "kt_observation.v1",
+            "agent": "KTObservationBuilder",
+            "point_id": "数据结构_第8章_排序_排序",
+            "knowledge_point": "排序",
+            "observed_correct": false,
+            "correctness_label": "partial",
+            "weakness_type": "confusion_gap",
+            "evidence_confidence": 0.9,
+            "evidence_refs": [],
+            "source": "llm_dialogue_evidence"
+          },
+          "field_updates": [
+            {
+              "field": "weak_points",
+              "value": [
+                "排序"
+              ],
+              "confidence": 0.9,
+              "evidence": [],
+              "source": [
+                "Dialogue-KT",
+                "LLM-KT"
+              ],
+              "updated_at": "2026-06-11T08:19:30+08:00"
+            },
+            {
+              "field": "misconceptions",
+              "value": [
+                "混淆冒泡排序和选择排序的稳定性"
+              ],
+              "confidence": 0.9,
+              "evidence": [],
+              "source": [
+                "Dialogue-KT"
+              ],
+              "updated_at": "2026-06-11T08:19:30+08:00"
+            },
+            {
+              "field": "weakness_type",
+              "value": [
+                "confusion_gap"
+              ],
+              "confidence": 0.9,
+              "evidence": [],
+              "source": [
+                "Dialogue-KT",
+                "LLM-KT"
+              ],
+              "updated_at": "2026-06-11T08:19:30+08:00"
+            }
+          ]
+        }
+      },
+      "scores": {
+        "ready": true,
+        "point_hit": false,
+        "correctness_hit": true,
+        "weakness_type_hit": false,
+        "misconception_hit": false,
+        "resource_preference_hit": true,
+        "learning_pace_hit": true
+      }
+    },
+    {
+      "case_id": "arp_dns_016",
+      "expected": {
+        "primary_point": "ARP协议",
+        "primary_point_keywords": [
+          "ARP协议",
+          "DNS"
+        ],
+        "weakness_type": "confusion_gap",
+        "observed_correct": false,
+        "profile_patch": {
+          "weak_points": [
+            "ARP协议"
+          ],
+          "misconceptions": [
+            "混淆ARP与DNS"
+          ],
+          "resource_preference": []
+        }
+      },
+      "predicted": {
+        "status": "ready",
+        "fallback_reason": null,
+        "dialogue_evidence": {
+          "schema": "dialogue_evidence.v1",
+          "agent": "DialogueEvidenceExtractor",
+          "mode": "llm_only",
+          "knowledge_point": "ARP协议",
+          "point_id": "计算机网络_第4章_网络层_ARP协议",
+          "subject": "计算机网络",
+          "chapter": "第4章 网络层",
+          "correctness_label": "incorrect",
+          "observed_correct": false,
+          "weakness_type": "confusion_gap",
+          "misconception": "混淆ARP和DNS",
+          "confidence": 0.9,
+          "resource_preference": [],
+          "learning_goal": null,
+          "learning_pace": null,
+          "evidence_refs": [
+            "kp::计算机网络_第4章_网络层_ARP协议",
+            "kp::计算机网络_第6章_应用层_DNS"
+          ]
+        },
+        "kt_observation": {
+          "schema": "kt_observation.v1",
+          "agent": "KTObservationBuilder",
+          "point_id": "计算机网络_第4章_网络层_ARP协议",
+          "knowledge_point": "ARP协议",
+          "observed_correct": false,
+          "correctness_label": "incorrect",
+          "weakness_type": "confusion_gap",
+          "evidence_confidence": 0.9,
+          "evidence_refs": [
+            "kp::计算机网络_第4章_网络层_ARP协议",
+            "kp::计算机网络_第6章_应用层_DNS"
+          ],
+          "source": "llm_dialogue_evidence"
+        },
+        "profile_patch": {
+          "schema": "profile_patch.v1",
+          "agent": "LearnerProfileMemoryAgent",
+          "mode": "llm_only",
+          "event_id": null,
+          "created_at": "2026-06-11T08:19:36+08:00",
+          "kt_observation": {
+            "schema": "kt_observation.v1",
+            "agent": "KTObservationBuilder",
+            "point_id": "计算机网络_第4章_网络层_ARP协议",
+            "knowledge_point": "ARP协议",
+            "observed_correct": false,
+            "correctness_label": "incorrect",
+            "weakness_type": "confusion_gap",
+            "evidence_confidence": 0.9,
+            "evidence_refs": [
+              "kp::计算机网络_第4章_网络层_ARP协议",
+              "kp::计算机网络_第6章_应用层_DNS"
+            ],
+            "source": "llm_dialogue_evidence"
+          },
+          "field_updates": [
+            {
+              "field": "weak_points",
+              "value": [
+                "ARP协议"
+              ],
+              "confidence": 0.9,
+              "evidence": [
+                "kp::计算机网络_第4章_网络层_ARP协议",
+                "kp::计算机网络_第6章_应用层_DNS"
+              ],
+              "source": [
+                "Dialogue-KT",
+                "LLM-KT"
+              ],
+              "updated_at": "2026-06-11T08:19:36+08:00"
+            },
+            {
+              "field": "misconceptions",
+              "value": [
+                "混淆ARP和DNS"
+              ],
+              "confidence": 0.9,
+              "evidence": [
+                "kp::计算机网络_第4章_网络层_ARP协议",
+                "kp::计算机网络_第6章_应用层_DNS"
+              ],
+              "source": [
+                "Dialogue-KT"
+              ],
+              "updated_at": "2026-06-11T08:19:36+08:00"
+            },
+            {
+              "field": "weakness_type",
+              "value": [
+                "confusion_gap"
+              ],
+              "confidence": 0.9,
+              "evidence": [
+                "kp::计算机网络_第4章_网络层_ARP协议",
+                "kp::计算机网络_第6章_应用层_DNS"
+              ],
+              "source": [
+                "Dialogue-KT",
+                "LLM-KT"
+              ],
+              "updated_at": "2026-06-11T08:19:36+08:00"
+            }
+          ]
+        }
+      },
+      "scores": {
+        "ready": true,
+        "point_hit": true,
+        "correctness_hit": true,
+        "weakness_type_hit": true,
+        "misconception_hit": false,
+        "resource_preference_hit": true,
+        "learning_pace_hit": true
+      }
+    },
+    {
+      "case_id": "subnet_mask_017",
+      "expected": {
+        "primary_point": "IP地址与子网划分",
+        "primary_point_keywords": [
+          "IP地址与子网划分",
+          "子网划分"
+        ],
+        "weakness_type": "concept_gap",
+        "observed_correct": false,
+        "profile_patch": {
+          "weak_points": [
+            "IP地址与子网划分"
+          ],
+          "misconceptions": [
+            "误解子网掩码与主机位"
+          ],
+          "resource_preference": []
+        }
+      },
+      "predicted": {
+        "status": "ready",
+        "fallback_reason": null,
+        "dialogue_evidence": {
+          "schema": "dialogue_evidence.v1",
+          "agent": "DialogueEvidenceExtractor",
+          "mode": "llm_only",
+          "knowledge_point": "IP地址与子网划分",
+          "point_id": "计算机网络_第4章_网络层_IP地址与子网划分",
+          "subject": "计算机网络",
+          "chapter": "第4章 网络层",
+          "correctness_label": "incorrect",
+          "observed_correct": false,
+          "weakness_type": "concept_gap",
+          "misconception": "误解子网掩码和主机位关系",
+          "confidence": 0.9,
+          "resource_preference": [],
+          "learning_goal": null,
+          "learning_pace": null,
+          "evidence_refs": []
+        },
+        "kt_observation": {
+          "schema": "kt_observation.v1",
+          "agent": "KTObservationBuilder",
+          "point_id": "计算机网络_第4章_网络层_IP地址与子网划分",
+          "knowledge_point": "IP地址与子网划分",
+          "observed_correct": false,
+          "correctness_label": "incorrect",
+          "weakness_type": "concept_gap",
+          "evidence_confidence": 0.9,
+          "evidence_refs": [],
+          "source": "llm_dialogue_evidence"
+        },
+        "profile_patch": {
+          "schema": "profile_patch.v1",
+          "agent": "LearnerProfileMemoryAgent",
+          "mode": "llm_only",
+          "event_id": null,
+          "created_at": "2026-06-11T08:19:42+08:00",
+          "kt_observation": {
+            "schema": "kt_observation.v1",
+            "agent": "KTObservationBuilder",
+            "point_id": "计算机网络_第4章_网络层_IP地址与子网划分",
+            "knowledge_point": "IP地址与子网划分",
+            "observed_correct": false,
+            "correctness_label": "incorrect",
+            "weakness_type": "concept_gap",
+            "evidence_confidence": 0.9,
+            "evidence_refs": [],
+            "source": "llm_dialogue_evidence"
+          },
+          "field_updates": [
+            {
+              "field": "weak_points",
+              "value": [
+                "IP地址与子网划分"
+              ],
+              "confidence": 0.9,
+              "evidence": [],
+              "source": [
+                "Dialogue-KT",
+                "LLM-KT"
+              ],
+              "updated_at": "2026-06-11T08:19:42+08:00"
+            },
+            {
+              "field": "misconceptions",
+              "value": [
+                "误解子网掩码和主机位关系"
+              ],
+              "confidence": 0.9,
+              "evidence": [],
+              "source": [
+                "Dialogue-KT"
+              ],
+              "updated_at": "2026-06-11T08:19:42+08:00"
+            },
+            {
+              "field": "weakness_type",
+              "value": [
+                "concept_gap"
+              ],
+              "confidence": 0.9,
+              "evidence": [],
+              "source": [
+                "Dialogue-KT",
+                "LLM-KT"
+              ],
+              "updated_at": "2026-06-11T08:19:42+08:00"
+            }
+          ]
+        }
+      },
+      "scores": {
+        "ready": true,
+        "point_hit": true,
+        "correctness_hit": true,
+        "weakness_type_hit": true,
+        "misconception_hit": false,
+        "resource_preference_hit": true,
+        "learning_pace_hit": true
+      }
+    },
+    {
+      "case_id": "icmp_018",
+      "expected": {
+        "primary_point": "ICMP协议",
+        "primary_point_keywords": [
+          "ICMP协议",
+          "ARP协议"
+        ],
+        "weakness_type": "confusion_gap",
+        "observed_correct": false,
+        "profile_patch": {
+          "weak_points": [
+            "ICMP协议"
+          ],
+          "misconceptions": [
+            "混淆ICMP与ARP"
+          ],
+          "resource_preference": []
+        }
+      },
+      "predicted": {
+        "status": "ready",
+        "fallback_reason": null,
+        "dialogue_evidence": {
+          "schema": "dialogue_evidence.v1",
+          "agent": "DialogueEvidenceExtractor",
+          "mode": "llm_only",
+          "knowledge_point": "ICMP协议",
+          "point_id": "计算机网络_第4章_网络层_ICMP协议",
+          "subject": "计算机网络",
+          "chapter": "第4章 网络层",
+          "correctness_label": "incorrect",
+          "observed_correct": false,
+          "weakness_type": "confusion_gap",
+          "misconception": "混淆ICMP和ARP协议",
+          "confidence": 0.9,
+          "resource_preference": [],
+          "learning_goal": null,
+          "learning_pace": null,
+          "evidence_refs": []
+        },
+        "kt_observation": {
+          "schema": "kt_observation.v1",
+          "agent": "KTObservationBuilder",
+          "point_id": "计算机网络_第4章_网络层_ICMP协议",
+          "knowledge_point": "ICMP协议",
+          "observed_correct": false,
+          "correctness_label": "incorrect",
+          "weakness_type": "confusion_gap",
+          "evidence_confidence": 0.9,
+          "evidence_refs": [],
+          "source": "llm_dialogue_evidence"
+        },
+        "profile_patch": {
+          "schema": "profile_patch.v1",
+          "agent": "LearnerProfileMemoryAgent",
+          "mode": "llm_only",
+          "event_id": null,
+          "created_at": "2026-06-11T08:19:46+08:00",
+          "kt_observation": {
+            "schema": "kt_observation.v1",
+            "agent": "KTObservationBuilder",
+            "point_id": "计算机网络_第4章_网络层_ICMP协议",
+            "knowledge_point": "ICMP协议",
+            "observed_correct": false,
+            "correctness_label": "incorrect",
+            "weakness_type": "confusion_gap",
+            "evidence_confidence": 0.9,
+            "evidence_refs": [],
+            "source": "llm_dialogue_evidence"
+          },
+          "field_updates": [
+            {
+              "field": "weak_points",
+              "value": [
+                "ICMP协议"
+              ],
+              "confidence": 0.9,
+              "evidence": [],
+              "source": [
+                "Dialogue-KT",
+                "LLM-KT"
+              ],
+              "updated_at": "2026-06-11T08:19:46+08:00"
+            },
+            {
+              "field": "misconceptions",
+              "value": [
+                "混淆ICMP和ARP协议"
+              ],
+              "confidence": 0.9,
+              "evidence": [],
+              "source": [
+                "Dialogue-KT"
+              ],
+              "updated_at": "2026-06-11T08:19:46+08:00"
+            },
+            {
+              "field": "weakness_type",
+              "value": [
+                "confusion_gap"
+              ],
+              "confidence": 0.9,
+              "evidence": [],
+              "source": [
+                "Dialogue-KT",
+                "LLM-KT"
+              ],
+              "updated_at": "2026-06-11T08:19:46+08:00"
+            }
+          ]
+        }
+      },
+      "scores": {
+        "ready": true,
+        "point_hit": true,
+        "correctness_hit": true,
+        "weakness_type_hit": true,
+        "misconception_hit": false,
+        "resource_preference_hit": true,
+        "learning_pace_hit": true
+      }
+    },
+    {
+      "case_id": "udp_tcp_019",
+      "expected": {
+        "primary_point": "UDP协议",
+        "primary_point_keywords": [
+          "UDP协议",
+          "TCP"
+        ],
+        "weakness_type": "confusion_gap",
+        "observed_correct": false,
+        "profile_patch": {
+          "weak_points": [
+            "UDP协议"
+          ],
+          "misconceptions": [
+            "混淆UDP与TCP可靠性"
+          ],
+          "resource_preference": []
+        }
+      },
+      "predicted": {
+        "status": "ready",
+        "fallback_reason": null,
+        "dialogue_evidence": {
+          "schema": "dialogue_evidence.v1",
+          "agent": "DialogueEvidenceExtractor",
+          "mode": "llm_only",
+          "knowledge_point": "流式服务",
+          "point_id": "计算机网络_第8章_互联网上的音频_视频服务_流式服务",
+          "subject": "计算机网络",
+          "chapter": "第8章 互联网上的音频/视频服务",
+          "correctness_label": "incorrect",
+          "observed_correct": false,
+          "weakness_type": "concept_gap",
+          "misconception": "误解UDP和TCP的性能特点",
+          "confidence": 0.8,
+          "resource_preference": [],
+          "learning_goal": null,
+          "learning_pace": null,
+          "evidence_refs": []
+        },
+        "kt_observation": {
+          "schema": "kt_observation.v1",
+          "agent": "KTObservationBuilder",
+          "point_id": "计算机网络_第8章_互联网上的音频_视频服务_流式服务",
+          "knowledge_point": "流式服务",
+          "observed_correct": false,
+          "correctness_label": "incorrect",
+          "weakness_type": "concept_gap",
+          "evidence_confidence": 0.8,
+          "evidence_refs": [],
+          "source": "llm_dialogue_evidence"
+        },
+        "profile_patch": {
+          "schema": "profile_patch.v1",
+          "agent": "LearnerProfileMemoryAgent",
+          "mode": "llm_only",
+          "event_id": null,
+          "created_at": "2026-06-11T08:19:51+08:00",
+          "kt_observation": {
+            "schema": "kt_observation.v1",
+            "agent": "KTObservationBuilder",
+            "point_id": "计算机网络_第8章_互联网上的音频_视频服务_流式服务",
+            "knowledge_point": "流式服务",
+            "observed_correct": false,
+            "correctness_label": "incorrect",
+            "weakness_type": "concept_gap",
+            "evidence_confidence": 0.8,
+            "evidence_refs": [],
+            "source": "llm_dialogue_evidence"
+          },
+          "field_updates": [
+            {
+              "field": "weak_points",
+              "value": [
+                "流式服务"
+              ],
+              "confidence": 0.8,
+              "evidence": [],
+              "source": [
+                "Dialogue-KT",
+                "LLM-KT"
+              ],
+              "updated_at": "2026-06-11T08:19:51+08:00"
+            },
+            {
+              "field": "misconceptions",
+              "value": [
+                "误解UDP和TCP的性能特点"
+              ],
+              "confidence": 0.8,
+              "evidence": [],
+              "source": [
+                "Dialogue-KT"
+              ],
+              "updated_at": "2026-06-11T08:19:51+08:00"
+            },
+            {
+              "field": "weakness_type",
+              "value": [
+                "concept_gap"
+              ],
+              "confidence": 0.8,
+              "evidence": [],
+              "source": [
+                "Dialogue-KT",
+                "LLM-KT"
+              ],
+              "updated_at": "2026-06-11T08:19:51+08:00"
+            }
+          ]
+        }
+      },
+      "scores": {
+        "ready": true,
+        "point_hit": false,
+        "correctness_hit": true,
+        "weakness_type_hit": false,
+        "misconception_hit": false,
+        "resource_preference_hit": true,
+        "learning_pace_hit": true
+      }
+    },
+    {
+      "case_id": "tcp_reliable_transfer_020",
+      "expected": {
+        "primary_point": "TCP可靠传输",
+        "primary_point_keywords": [
+          "TCP可靠传输",
+          "TCP"
+        ],
+        "weakness_type": "concept_gap",
+        "observed_correct": false,
+        "profile_patch": {
+          "weak_points": [
+            "TCP可靠传输"
+          ],
+          "misconceptions": [
+            "混淆确认号和序号"
+          ],
+          "resource_preference": []
+        }
+      },
+      "predicted": {
+        "status": "ready",
+        "fallback_reason": null,
+        "dialogue_evidence": {
+          "schema": "dialogue_evidence.v1",
+          "agent": "DialogueEvidenceExtractor",
+          "mode": "llm_only",
+          "knowledge_point": "TCP可靠传输",
+          "point_id": "计算机网络_第5章_运输层_TCP可靠传输",
+          "subject": "计算机网络",
+          "chapter": "第5章 运输层",
+          "correctness_label": "incorrect",
+          "observed_correct": false,
+          "weakness_type": "confusion_gap",
+          "misconception": "混淆确认号和序号",
+          "confidence": 0.9,
+          "resource_preference": [],
+          "learning_goal": null,
+          "learning_pace": null,
+          "evidence_refs": []
+        },
+        "kt_observation": {
+          "schema": "kt_observation.v1",
+          "agent": "KTObservationBuilder",
+          "point_id": "计算机网络_第5章_运输层_TCP可靠传输",
+          "knowledge_point": "TCP可靠传输",
+          "observed_correct": false,
+          "correctness_label": "incorrect",
+          "weakness_type": "confusion_gap",
+          "evidence_confidence": 0.9,
+          "evidence_refs": [],
+          "source": "llm_dialogue_evidence"
+        },
+        "profile_patch": {
+          "schema": "profile_patch.v1",
+          "agent": "LearnerProfileMemoryAgent",
+          "mode": "llm_only",
+          "event_id": null,
+          "created_at": "2026-06-11T08:19:56+08:00",
+          "kt_observation": {
+            "schema": "kt_observation.v1",
+            "agent": "KTObservationBuilder",
+            "point_id": "计算机网络_第5章_运输层_TCP可靠传输",
+            "knowledge_point": "TCP可靠传输",
+            "observed_correct": false,
+            "correctness_label": "incorrect",
+            "weakness_type": "confusion_gap",
+            "evidence_confidence": 0.9,
+            "evidence_refs": [],
+            "source": "llm_dialogue_evidence"
+          },
+          "field_updates": [
+            {
+              "field": "weak_points",
+              "value": [
+                "TCP可靠传输"
+              ],
+              "confidence": 0.9,
+              "evidence": [],
+              "source": [
+                "Dialogue-KT",
+                "LLM-KT"
+              ],
+              "updated_at": "2026-06-11T08:19:56+08:00"
+            },
+            {
+              "field": "misconceptions",
+              "value": [
+                "混淆确认号和序号"
+              ],
+              "confidence": 0.9,
+              "evidence": [],
+              "source": [
+                "Dialogue-KT"
+              ],
+              "updated_at": "2026-06-11T08:19:56+08:00"
+            },
+            {
+              "field": "weakness_type",
+              "value": [
+                "confusion_gap"
+              ],
+              "confidence": 0.9,
+              "evidence": [],
+              "source": [
+                "Dialogue-KT",
+                "LLM-KT"
+              ],
+              "updated_at": "2026-06-11T08:19:56+08:00"
+            }
+          ]
+        }
+      },
+      "scores": {
+        "ready": true,
+        "point_hit": true,
+        "correctness_hit": true,
+        "weakness_type_hit": false,
+        "misconception_hit": true,
+        "resource_preference_hit": true,
+        "learning_pace_hit": true
+      }
+    },
+    {
+      "case_id": "tcp_sliding_window_021",
+      "expected": {
+        "primary_point": "TCP滑动窗口",
+        "primary_point_keywords": [
+          "TCP滑动窗口",
+          "TCP拥塞控制"
+        ],
+        "weakness_type": "confusion_gap",
+        "observed_correct": false,
+        "profile_patch": {
+          "weak_points": [
+            "TCP滑动窗口"
+          ],
+          "misconceptions": [
+            "混淆发送窗口和接收窗口"
+          ],
+          "resource_preference": []
+        }
+      },
+      "predicted": {
+        "status": "ready",
+        "fallback_reason": null,
+        "dialogue_evidence": {
+          "schema": "dialogue_evidence.v1",
+          "agent": "DialogueEvidenceExtractor",
+          "mode": "llm_only",
+          "knowledge_point": "TCP滑动窗口",
+          "point_id": "计算机网络_第5章_运输层_TCP滑动窗口",
+          "subject": "计算机网络",
+          "chapter": "第5章 运输层",
+          "correctness_label": "incorrect",
+          "observed_correct": false,
+          "weakness_type": "concept_gap",
+          "misconception": "误解发送窗口和接收窗口关系",
+          "confidence": 0.9,
+          "resource_preference": [],
+          "learning_goal": null,
+          "learning_pace": null,
+          "evidence_refs": []
+        },
+        "kt_observation": {
+          "schema": "kt_observation.v1",
+          "agent": "KTObservationBuilder",
+          "point_id": "计算机网络_第5章_运输层_TCP滑动窗口",
+          "knowledge_point": "TCP滑动窗口",
+          "observed_correct": false,
+          "correctness_label": "incorrect",
+          "weakness_type": "concept_gap",
+          "evidence_confidence": 0.9,
+          "evidence_refs": [],
+          "source": "llm_dialogue_evidence"
+        },
+        "profile_patch": {
+          "schema": "profile_patch.v1",
+          "agent": "LearnerProfileMemoryAgent",
+          "mode": "llm_only",
+          "event_id": null,
+          "created_at": "2026-06-11T08:20:01+08:00",
+          "kt_observation": {
+            "schema": "kt_observation.v1",
+            "agent": "KTObservationBuilder",
+            "point_id": "计算机网络_第5章_运输层_TCP滑动窗口",
+            "knowledge_point": "TCP滑动窗口",
+            "observed_correct": false,
+            "correctness_label": "incorrect",
+            "weakness_type": "concept_gap",
+            "evidence_confidence": 0.9,
+            "evidence_refs": [],
+            "source": "llm_dialogue_evidence"
+          },
+          "field_updates": [
+            {
+              "field": "weak_points",
+              "value": [
+                "TCP滑动窗口"
+              ],
+              "confidence": 0.9,
+              "evidence": [],
+              "source": [
+                "Dialogue-KT",
+                "LLM-KT"
+              ],
+              "updated_at": "2026-06-11T08:20:01+08:00"
+            },
+            {
+              "field": "misconceptions",
+              "value": [
+                "误解发送窗口和接收窗口关系"
+              ],
+              "confidence": 0.9,
+              "evidence": [],
+              "source": [
+                "Dialogue-KT"
+              ],
+              "updated_at": "2026-06-11T08:20:01+08:00"
+            },
+            {
+              "field": "weakness_type",
+              "value": [
+                "concept_gap"
+              ],
+              "confidence": 0.9,
+              "evidence": [],
+              "source": [
+                "Dialogue-KT",
+                "LLM-KT"
+              ],
+              "updated_at": "2026-06-11T08:20:01+08:00"
+            }
+          ]
+        }
+      },
+      "scores": {
+        "ready": true,
+        "point_hit": true,
+        "correctness_hit": true,
+        "weakness_type_hit": false,
+        "misconception_hit": false,
+        "resource_preference_hit": true,
+        "learning_pace_hit": true
+      }
+    },
+    {
+      "case_id": "http_web_022",
+      "expected": {
+        "primary_point": "HTTP与Web",
+        "primary_point_keywords": [
+          "HTTP与Web",
+          "HTTP"
+        ],
+        "weakness_type": "concept_gap",
+        "observed_correct": false,
+        "profile_patch": {
+          "weak_points": [
+            "HTTP与Web"
+          ],
+          "misconceptions": [
+            "误解状态码与请求方法"
+          ],
+          "resource_preference": []
+        }
+      },
+      "predicted": {
+        "status": "ready",
+        "fallback_reason": null,
+        "dialogue_evidence": {
+          "schema": "dialogue_evidence.v1",
+          "agent": "DialogueEvidenceExtractor",
+          "mode": "llm_only",
+          "knowledge_point": "HTTP与Web",
+          "point_id": "计算机网络_第6章_应用层_HTTP与Web",
+          "subject": "计算机网络",
+          "chapter": "第6章 应用层",
+          "correctness_label": "incorrect",
+          "observed_correct": false,
+          "weakness_type": "concept_gap",
+          "misconception": "误解HTTP状态码定义",
+          "confidence": 0.9,
+          "resource_preference": [],
+          "learning_goal": null,
+          "learning_pace": null,
+          "evidence_refs": []
+        },
+        "kt_observation": {
+          "schema": "kt_observation.v1",
+          "agent": "KTObservationBuilder",
+          "point_id": "计算机网络_第6章_应用层_HTTP与Web",
+          "knowledge_point": "HTTP与Web",
+          "observed_correct": false,
+          "correctness_label": "incorrect",
+          "weakness_type": "concept_gap",
+          "evidence_confidence": 0.9,
+          "evidence_refs": [],
+          "source": "llm_dialogue_evidence"
+        },
+        "profile_patch": {
+          "schema": "profile_patch.v1",
+          "agent": "LearnerProfileMemoryAgent",
+          "mode": "llm_only",
+          "event_id": null,
+          "created_at": "2026-06-11T08:20:06+08:00",
+          "kt_observation": {
+            "schema": "kt_observation.v1",
+            "agent": "KTObservationBuilder",
+            "point_id": "计算机网络_第6章_应用层_HTTP与Web",
+            "knowledge_point": "HTTP与Web",
+            "observed_correct": false,
+            "correctness_label": "incorrect",
+            "weakness_type": "concept_gap",
+            "evidence_confidence": 0.9,
+            "evidence_refs": [],
+            "source": "llm_dialogue_evidence"
+          },
+          "field_updates": [
+            {
+              "field": "weak_points",
+              "value": [
+                "HTTP与Web"
+              ],
+              "confidence": 0.9,
+              "evidence": [],
+              "source": [
+                "Dialogue-KT",
+                "LLM-KT"
+              ],
+              "updated_at": "2026-06-11T08:20:06+08:00"
+            },
+            {
+              "field": "misconceptions",
+              "value": [
+                "误解HTTP状态码定义"
+              ],
+              "confidence": 0.9,
+              "evidence": [],
+              "source": [
+                "Dialogue-KT"
+              ],
+              "updated_at": "2026-06-11T08:20:06+08:00"
+            },
+            {
+              "field": "weakness_type",
+              "value": [
+                "concept_gap"
+              ],
+              "confidence": 0.9,
+              "evidence": [],
+              "source": [
+                "Dialogue-KT",
+                "LLM-KT"
+              ],
+              "updated_at": "2026-06-11T08:20:06+08:00"
+            }
+          ]
+        }
+      },
+      "scores": {
+        "ready": true,
+        "point_hit": true,
+        "correctness_hit": true,
+        "weakness_type_hit": true,
+        "misconception_hit": false,
+        "resource_preference_hit": true,
+        "learning_pace_hit": true
+      }
+    },
+    {
+      "case_id": "osi_tcpip_023",
+      "expected": {
+        "primary_point": "OSI/RM与TCP/IP模型",
+        "primary_point_keywords": [
+          "OSI/RM与TCP/IP模型",
+          "TCP/IP模型",
+          "OSI"
+        ],
+        "weakness_type": "confusion_gap",
+        "observed_correct": false,
+        "profile_patch": {
+          "weak_points": [
+            "OSI/RM与TCP/IP模型"
+          ],
+          "misconceptions": [
+            "混淆OSI与TCP/IP分层"
+          ],
+          "resource_preference": []
+        }
+      },
+      "predicted": {
+        "status": "ready",
+        "fallback_reason": null,
+        "dialogue_evidence": {
+          "schema": "dialogue_evidence.v1",
+          "agent": "DialogueEvidenceExtractor",
+          "mode": "llm_only",
+          "knowledge_point": "计算机网络体系结构",
+          "point_id": "计算机网络_第1章_概述_计算机网络体系结构",
+          "subject": "计算机网络",
+          "chapter": "第1章 概述",
+          "correctness_label": "incorrect",
+          "observed_correct": false,
+          "weakness_type": "confusion_gap",
+          "misconception": "混淆OSI和TCP/IP模型分层",
+          "confidence": 0.9,
+          "resource_preference": [],
+          "learning_goal": null,
+          "learning_pace": null,
+          "evidence_refs": []
+        },
+        "kt_observation": {
+          "schema": "kt_observation.v1",
+          "agent": "KTObservationBuilder",
+          "point_id": "计算机网络_第1章_概述_计算机网络体系结构",
+          "knowledge_point": "计算机网络体系结构",
+          "observed_correct": false,
+          "correctness_label": "incorrect",
+          "weakness_type": "confusion_gap",
+          "evidence_confidence": 0.9,
+          "evidence_refs": [],
+          "source": "llm_dialogue_evidence"
+        },
+        "profile_patch": {
+          "schema": "profile_patch.v1",
+          "agent": "LearnerProfileMemoryAgent",
+          "mode": "llm_only",
+          "event_id": null,
+          "created_at": "2026-06-11T08:20:12+08:00",
+          "kt_observation": {
+            "schema": "kt_observation.v1",
+            "agent": "KTObservationBuilder",
+            "point_id": "计算机网络_第1章_概述_计算机网络体系结构",
+            "knowledge_point": "计算机网络体系结构",
+            "observed_correct": false,
+            "correctness_label": "incorrect",
+            "weakness_type": "confusion_gap",
+            "evidence_confidence": 0.9,
+            "evidence_refs": [],
+            "source": "llm_dialogue_evidence"
+          },
+          "field_updates": [
+            {
+              "field": "weak_points",
+              "value": [
+                "计算机网络体系结构"
+              ],
+              "confidence": 0.9,
+              "evidence": [],
+              "source": [
+                "Dialogue-KT",
+                "LLM-KT"
+              ],
+              "updated_at": "2026-06-11T08:20:12+08:00"
+            },
+            {
+              "field": "misconceptions",
+              "value": [
+                "混淆OSI和TCP/IP模型分层"
+              ],
+              "confidence": 0.9,
+              "evidence": [],
+              "source": [
+                "Dialogue-KT"
+              ],
+              "updated_at": "2026-06-11T08:20:12+08:00"
+            },
+            {
+              "field": "weakness_type",
+              "value": [
+                "confusion_gap"
+              ],
+              "confidence": 0.9,
+              "evidence": [],
+              "source": [
+                "Dialogue-KT",
+                "LLM-KT"
+              ],
+              "updated_at": "2026-06-11T08:20:12+08:00"
+            }
+          ]
+        }
+      },
+      "scores": {
+        "ready": true,
+        "point_hit": false,
+        "correctness_hit": true,
+        "weakness_type_hit": true,
+        "misconception_hit": false,
+        "resource_preference_hit": true,
+        "learning_pace_hit": true
+      }
+    },
+    {
+      "case_id": "ppp_024",
+      "expected": {
+        "primary_point": "PPP协议",
+        "primary_point_keywords": [
+          "PPP协议"
+        ],
+        "weakness_type": "concept_gap",
+        "observed_correct": false,
+        "profile_patch": {
+          "weak_points": [
+            "PPP协议"
+          ],
+          "misconceptions": [
+            "误解PPP工作层次"
+          ],
+          "resource_preference": []
+        }
+      },
+      "predicted": {
+        "status": "ready",
+        "fallback_reason": null,
+        "dialogue_evidence": {
+          "schema": "dialogue_evidence.v1",
+          "agent": "DialogueEvidenceExtractor",
+          "mode": "llm_only",
+          "knowledge_point": "PPP协议",
+          "point_id": "计算机网络_第3章_数据链路层_PPP协议",
+          "subject": "计算机网络",
+          "chapter": "第3章 数据链路层",
+          "correctness_label": "incorrect",
+          "observed_correct": false,
+          "weakness_type": "confusion_gap",
+          "misconception": "混淆PPP协议和路由选择",
+          "confidence": 0.9,
+          "resource_preference": [],
+          "learning_goal": null,
+          "learning_pace": null,
+          "evidence_refs": []
+        },
+        "kt_observation": {
+          "schema": "kt_observation.v1",
+          "agent": "KTObservationBuilder",
+          "point_id": "计算机网络_第3章_数据链路层_PPP协议",
+          "knowledge_point": "PPP协议",
+          "observed_correct": false,
+          "correctness_label": "incorrect",
+          "weakness_type": "confusion_gap",
+          "evidence_confidence": 0.9,
+          "evidence_refs": [],
+          "source": "llm_dialogue_evidence"
+        },
+        "profile_patch": {
+          "schema": "profile_patch.v1",
+          "agent": "LearnerProfileMemoryAgent",
+          "mode": "llm_only",
+          "event_id": null,
+          "created_at": "2026-06-11T08:20:17+08:00",
+          "kt_observation": {
+            "schema": "kt_observation.v1",
+            "agent": "KTObservationBuilder",
+            "point_id": "计算机网络_第3章_数据链路层_PPP协议",
+            "knowledge_point": "PPP协议",
+            "observed_correct": false,
+            "correctness_label": "incorrect",
+            "weakness_type": "confusion_gap",
+            "evidence_confidence": 0.9,
+            "evidence_refs": [],
+            "source": "llm_dialogue_evidence"
+          },
+          "field_updates": [
+            {
+              "field": "weak_points",
+              "value": [
+                "PPP协议"
+              ],
+              "confidence": 0.9,
+              "evidence": [],
+              "source": [
+                "Dialogue-KT",
+                "LLM-KT"
+              ],
+              "updated_at": "2026-06-11T08:20:17+08:00"
+            },
+            {
+              "field": "misconceptions",
+              "value": [
+                "混淆PPP协议和路由选择"
+              ],
+              "confidence": 0.9,
+              "evidence": [],
+              "source": [
+                "Dialogue-KT"
+              ],
+              "updated_at": "2026-06-11T08:20:17+08:00"
+            },
+            {
+              "field": "weakness_type",
+              "value": [
+                "confusion_gap"
+              ],
+              "confidence": 0.9,
+              "evidence": [],
+              "source": [
+                "Dialogue-KT",
+                "LLM-KT"
+              ],
+              "updated_at": "2026-06-11T08:20:17+08:00"
+            }
+          ]
+        }
+      },
+      "scores": {
+        "ready": true,
+        "point_hit": true,
+        "correctness_hit": true,
+        "weakness_type_hit": false,
+        "misconception_hit": false,
+        "resource_preference_hit": true,
+        "learning_pace_hit": true
+      }
+    },
+    {
+      "case_id": "ethernet_csma_025",
+      "expected": {
+        "primary_point": "以太网与CSMA/CD",
+        "primary_point_keywords": [
+          "以太网与CSMA/CD",
+          "CSMA/CD"
+        ],
+        "weakness_type": "concept_gap",
+        "observed_correct": false,
+        "profile_patch": {
+          "weak_points": [
+            "以太网与CSMA/CD"
+          ],
+          "misconceptions": [
+            "误解冲突检测条件"
+          ],
+          "resource_preference": []
+        }
+      },
+      "predicted": {
+        "status": "ready",
+        "fallback_reason": null,
+        "dialogue_evidence": {
+          "schema": "dialogue_evidence.v1",
+          "agent": "DialogueEvidenceExtractor",
+          "mode": "llm_only",
+          "knowledge_point": "交换机与局域网",
+          "point_id": "计算机网络_第3章_数据链路层_交换机与局域网",
+          "subject": "计算机网络",
+          "chapter": "第3章 数据链路层",
+          "correctness_label": "incorrect",
+          "observed_correct": false,
+          "weakness_type": "confusion_gap",
+          "misconception": "混淆CSMA/CD和交换机确认机制",
+          "confidence": 0.9,
+          "resource_preference": [],
+          "learning_goal": null,
+          "learning_pace": null,
+          "evidence_refs": []
+        },
+        "kt_observation": {
+          "schema": "kt_observation.v1",
+          "agent": "KTObservationBuilder",
+          "point_id": "计算机网络_第3章_数据链路层_交换机与局域网",
+          "knowledge_point": "交换机与局域网",
+          "observed_correct": false,
+          "correctness_label": "incorrect",
+          "weakness_type": "confusion_gap",
+          "evidence_confidence": 0.9,
+          "evidence_refs": [],
+          "source": "llm_dialogue_evidence"
+        },
+        "profile_patch": {
+          "schema": "profile_patch.v1",
+          "agent": "LearnerProfileMemoryAgent",
+          "mode": "llm_only",
+          "event_id": null,
+          "created_at": "2026-06-11T08:20:22+08:00",
+          "kt_observation": {
+            "schema": "kt_observation.v1",
+            "agent": "KTObservationBuilder",
+            "point_id": "计算机网络_第3章_数据链路层_交换机与局域网",
+            "knowledge_point": "交换机与局域网",
+            "observed_correct": false,
+            "correctness_label": "incorrect",
+            "weakness_type": "confusion_gap",
+            "evidence_confidence": 0.9,
+            "evidence_refs": [],
+            "source": "llm_dialogue_evidence"
+          },
+          "field_updates": [
+            {
+              "field": "weak_points",
+              "value": [
+                "交换机与局域网"
+              ],
+              "confidence": 0.9,
+              "evidence": [],
+              "source": [
+                "Dialogue-KT",
+                "LLM-KT"
+              ],
+              "updated_at": "2026-06-11T08:20:22+08:00"
+            },
+            {
+              "field": "misconceptions",
+              "value": [
+                "混淆CSMA/CD和交换机确认机制"
+              ],
+              "confidence": 0.9,
+              "evidence": [],
+              "source": [
+                "Dialogue-KT"
+              ],
+              "updated_at": "2026-06-11T08:20:22+08:00"
+            },
+            {
+              "field": "weakness_type",
+              "value": [
+                "confusion_gap"
+              ],
+              "confidence": 0.9,
+              "evidence": [],
+              "source": [
+                "Dialogue-KT",
+                "LLM-KT"
+              ],
+              "updated_at": "2026-06-11T08:20:22+08:00"
+            }
+          ]
+        }
+      },
+      "scores": {
+        "ready": true,
+        "point_hit": false,
+        "correctness_hit": true,
+        "weakness_type_hit": false,
+        "misconception_hit": false,
+        "resource_preference_hit": true,
+        "learning_pace_hit": true
+      }
+    },
+    {
+      "case_id": "digital_signature_026",
+      "expected": {
+        "primary_point": "数字签名与鉴别",
+        "primary_point_keywords": [
+          "数字签名与鉴别",
+          "数字签名"
+        ],
+        "weakness_type": "confusion_gap",
+        "observed_correct": false,
+        "profile_patch": {
+          "weak_points": [
+            "数字签名与鉴别"
+          ],
+          "misconceptions": [
+            "混淆加密与签名"
+          ],
+          "resource_preference": []
+        }
+      },
+      "predicted": {
+        "status": "ready",
+        "fallback_reason": null,
+        "dialogue_evidence": {
+          "schema": "dialogue_evidence.v1",
+          "agent": "DialogueEvidenceExtractor",
+          "mode": "llm_only",
+          "knowledge_point": "数字签名与鉴别",
+          "point_id": "计算机网络_第7章_网络安全_数字签名与鉴别",
+          "subject": "计算机网络",
+          "chapter": "第7章 网络安全",
+          "correctness_label": "incorrect",
+          "observed_correct": false,
+          "weakness_type": "confusion_gap",
+          "misconception": "混淆数字签名和加密",
+          "confidence": 0.9,
+          "resource_preference": [],
+          "learning_goal": null,
+          "learning_pace": null,
+          "evidence_refs": []
+        },
+        "kt_observation": {
+          "schema": "kt_observation.v1",
+          "agent": "KTObservationBuilder",
+          "point_id": "计算机网络_第7章_网络安全_数字签名与鉴别",
+          "knowledge_point": "数字签名与鉴别",
+          "observed_correct": false,
+          "correctness_label": "incorrect",
+          "weakness_type": "confusion_gap",
+          "evidence_confidence": 0.9,
+          "evidence_refs": [],
+          "source": "llm_dialogue_evidence"
+        },
+        "profile_patch": {
+          "schema": "profile_patch.v1",
+          "agent": "LearnerProfileMemoryAgent",
+          "mode": "llm_only",
+          "event_id": null,
+          "created_at": "2026-06-11T08:20:27+08:00",
+          "kt_observation": {
+            "schema": "kt_observation.v1",
+            "agent": "KTObservationBuilder",
+            "point_id": "计算机网络_第7章_网络安全_数字签名与鉴别",
+            "knowledge_point": "数字签名与鉴别",
+            "observed_correct": false,
+            "correctness_label": "incorrect",
+            "weakness_type": "confusion_gap",
+            "evidence_confidence": 0.9,
+            "evidence_refs": [],
+            "source": "llm_dialogue_evidence"
+          },
+          "field_updates": [
+            {
+              "field": "weak_points",
+              "value": [
+                "数字签名与鉴别"
+              ],
+              "confidence": 0.9,
+              "evidence": [],
+              "source": [
+                "Dialogue-KT",
+                "LLM-KT"
+              ],
+              "updated_at": "2026-06-11T08:20:27+08:00"
+            },
+            {
+              "field": "misconceptions",
+              "value": [
+                "混淆数字签名和加密"
+              ],
+              "confidence": 0.9,
+              "evidence": [],
+              "source": [
+                "Dialogue-KT"
+              ],
+              "updated_at": "2026-06-11T08:20:27+08:00"
+            },
+            {
+              "field": "weakness_type",
+              "value": [
+                "confusion_gap"
+              ],
+              "confidence": 0.9,
+              "evidence": [],
+              "source": [
+                "Dialogue-KT",
+                "LLM-KT"
+              ],
+              "updated_at": "2026-06-11T08:20:27+08:00"
+            }
+          ]
+        }
+      },
+      "scores": {
+        "ready": true,
+        "point_hit": true,
+        "correctness_hit": true,
+        "weakness_type_hit": true,
+        "misconception_hit": false,
+        "resource_preference_hit": true,
+        "learning_pace_hit": true
+      }
+    },
+    {
+      "case_id": "transport_port_027",
+      "expected": {
+        "primary_point": "运输层端口与复用",
+        "primary_point_keywords": [
+          "运输层端口与复用",
+          "端口"
+        ],
+        "weakness_type": "concept_gap",
+        "observed_correct": false,
+        "profile_patch": {
+          "weak_points": [
+            "运输层端口与复用"
+          ],
+          "misconceptions": [
+            "误解端口与进程复用"
+          ],
+          "resource_preference": []
+        }
+      },
+      "predicted": {
+        "status": "ready",
+        "fallback_reason": null,
+        "dialogue_evidence": {
+          "schema": "dialogue_evidence.v1",
+          "agent": "DialogueEvidenceExtractor",
+          "mode": "llm_only",
+          "knowledge_point": "运输层端口与复用",
+          "point_id": "计算机网络_第5章_运输层_运输层端口与复用",
+          "subject": "计算机网络",
+          "chapter": "第5章 运输层",
+          "correctness_label": "incorrect",
+          "observed_correct": false,
+          "weakness_type": "concept_gap",
+          "misconception": "误解端口号作用",
+          "confidence": 0.9,
+          "resource_preference": [],
+          "learning_goal": null,
+          "learning_pace": null,
+          "evidence_refs": []
+        },
+        "kt_observation": {
+          "schema": "kt_observation.v1",
+          "agent": "KTObservationBuilder",
+          "point_id": "计算机网络_第5章_运输层_运输层端口与复用",
+          "knowledge_point": "运输层端口与复用",
+          "observed_correct": false,
+          "correctness_label": "incorrect",
+          "weakness_type": "concept_gap",
+          "evidence_confidence": 0.9,
+          "evidence_refs": [],
+          "source": "llm_dialogue_evidence"
+        },
+        "profile_patch": {
+          "schema": "profile_patch.v1",
+          "agent": "LearnerProfileMemoryAgent",
+          "mode": "llm_only",
+          "event_id": null,
+          "created_at": "2026-06-11T08:20:45+08:00",
+          "kt_observation": {
+            "schema": "kt_observation.v1",
+            "agent": "KTObservationBuilder",
+            "point_id": "计算机网络_第5章_运输层_运输层端口与复用",
+            "knowledge_point": "运输层端口与复用",
+            "observed_correct": false,
+            "correctness_label": "incorrect",
+            "weakness_type": "concept_gap",
+            "evidence_confidence": 0.9,
+            "evidence_refs": [],
+            "source": "llm_dialogue_evidence"
+          },
+          "field_updates": [
+            {
+              "field": "weak_points",
+              "value": [
+                "运输层端口与复用"
+              ],
+              "confidence": 0.9,
+              "evidence": [],
+              "source": [
+                "Dialogue-KT",
+                "LLM-KT"
+              ],
+              "updated_at": "2026-06-11T08:20:45+08:00"
+            },
+            {
+              "field": "misconceptions",
+              "value": [
+                "误解端口号作用"
+              ],
+              "confidence": 0.9,
+              "evidence": [],
+              "source": [
+                "Dialogue-KT"
+              ],
+              "updated_at": "2026-06-11T08:20:45+08:00"
+            },
+            {
+              "field": "weakness_type",
+              "value": [
+                "concept_gap"
+              ],
+              "confidence": 0.9,
+              "evidence": [],
+              "source": [
+                "Dialogue-KT",
+                "LLM-KT"
+              ],
+              "updated_at": "2026-06-11T08:20:45+08:00"
+            }
+          ]
+        }
+      },
+      "scores": {
+        "ready": true,
+        "point_hit": true,
+        "correctness_hit": true,
+        "weakness_type_hit": true,
+        "misconception_hit": false,
+        "resource_preference_hit": true,
+        "learning_pace_hit": true
+      }
+    },
+    {
+      "case_id": "ip_datagram_028",
+      "expected": {
+        "primary_point": "IP数据报",
+        "primary_point_keywords": [
+          "IP数据报",
+          "分片"
+        ],
+        "weakness_type": "concept_gap",
+        "observed_correct": false,
+        "profile_patch": {
+          "weak_points": [
+            "IP数据报"
+          ],
+          "misconceptions": [
+            "误解分片与重组位置"
+          ],
+          "resource_preference": []
+        }
+      },
+      "predicted": {
+        "status": "ready",
+        "fallback_reason": null,
+        "dialogue_evidence": {
+          "schema": "dialogue_evidence.v1",
+          "agent": "DialogueEvidenceExtractor",
+          "mode": "llm_only",
+          "knowledge_point": "IP数据报",
+          "point_id": "计算机网络_第4章_网络层_IP数据报",
+          "subject": "计算机网络",
+          "chapter": "第4章 网络层",
+          "correctness_label": "incorrect",
+          "observed_correct": false,
+          "weakness_type": "concept_gap",
+          "misconception": "误解分片和重组发生位置",
+          "confidence": 0.9,
+          "resource_preference": [],
+          "learning_goal": null,
+          "learning_pace": null,
+          "evidence_refs": []
+        },
+        "kt_observation": {
+          "schema": "kt_observation.v1",
+          "agent": "KTObservationBuilder",
+          "point_id": "计算机网络_第4章_网络层_IP数据报",
+          "knowledge_point": "IP数据报",
+          "observed_correct": false,
+          "correctness_label": "incorrect",
+          "weakness_type": "concept_gap",
+          "evidence_confidence": 0.9,
+          "evidence_refs": [],
+          "source": "llm_dialogue_evidence"
+        },
+        "profile_patch": {
+          "schema": "profile_patch.v1",
+          "agent": "LearnerProfileMemoryAgent",
+          "mode": "llm_only",
+          "event_id": null,
+          "created_at": "2026-06-11T08:20:52+08:00",
+          "kt_observation": {
+            "schema": "kt_observation.v1",
+            "agent": "KTObservationBuilder",
+            "point_id": "计算机网络_第4章_网络层_IP数据报",
+            "knowledge_point": "IP数据报",
+            "observed_correct": false,
+            "correctness_label": "incorrect",
+            "weakness_type": "concept_gap",
+            "evidence_confidence": 0.9,
+            "evidence_refs": [],
+            "source": "llm_dialogue_evidence"
+          },
+          "field_updates": [
+            {
+              "field": "weak_points",
+              "value": [
+                "IP数据报"
+              ],
+              "confidence": 0.9,
+              "evidence": [],
+              "source": [
+                "Dialogue-KT",
+                "LLM-KT"
+              ],
+              "updated_at": "2026-06-11T08:20:52+08:00"
+            },
+            {
+              "field": "misconceptions",
+              "value": [
+                "误解分片和重组发生位置"
+              ],
+              "confidence": 0.9,
+              "evidence": [],
+              "source": [
+                "Dialogue-KT"
+              ],
+              "updated_at": "2026-06-11T08:20:52+08:00"
+            },
+            {
+              "field": "weakness_type",
+              "value": [
+                "concept_gap"
+              ],
+              "confidence": 0.9,
+              "evidence": [],
+              "source": [
+                "Dialogue-KT",
+                "LLM-KT"
+              ],
+              "updated_at": "2026-06-11T08:20:52+08:00"
+            }
+          ]
+        }
+      },
+      "scores": {
+        "ready": true,
+        "point_hit": true,
+        "correctness_hit": true,
+        "weakness_type_hit": true,
+        "misconception_hit": false,
+        "resource_preference_hit": true,
+        "learning_pace_hit": true
+      }
+    },
+    {
+      "case_id": "rip_ospf_029",
+      "expected": {
+        "primary_point": "内部网关协议RIP/OSPF",
+        "primary_point_keywords": [
+          "内部网关协议RIP/OSPF",
+          "RIP",
+          "OSPF"
+        ],
+        "weakness_type": "confusion_gap",
+        "observed_correct": false,
+        "profile_patch": {
+          "weak_points": [
+            "内部网关协议RIP/OSPF"
+          ],
+          "misconceptions": [
+            "混淆RIP与OSPF"
+          ],
+          "resource_preference": []
+        }
+      },
+      "predicted": {
+        "status": "ready",
+        "fallback_reason": null,
+        "dialogue_evidence": {
+          "schema": "dialogue_evidence.v1",
+          "agent": "DialogueEvidenceExtractor",
+          "mode": "llm_only",
+          "knowledge_point": "内部网关协议RIP/OSPF",
+          "point_id": "计算机网络_第4章_网络层_内部网关协议RIP_OSPF",
+          "subject": "计算机网络",
+          "chapter": "第4章 网络层",
+          "correctness_label": "incorrect",
+          "observed_correct": false,
+          "weakness_type": "confusion_gap",
+          "misconception": "混淆RIP和OSPF协议类型及度量依据",
+          "confidence": 0.9,
+          "resource_preference": [],
+          "learning_goal": null,
+          "learning_pace": null,
+          "evidence_refs": []
+        },
+        "kt_observation": {
+          "schema": "kt_observation.v1",
+          "agent": "KTObservationBuilder",
+          "point_id": "计算机网络_第4章_网络层_内部网关协议RIP_OSPF",
+          "knowledge_point": "内部网关协议RIP/OSPF",
+          "observed_correct": false,
+          "correctness_label": "incorrect",
+          "weakness_type": "confusion_gap",
+          "evidence_confidence": 0.9,
+          "evidence_refs": [],
+          "source": "llm_dialogue_evidence"
+        },
+        "profile_patch": {
+          "schema": "profile_patch.v1",
+          "agent": "LearnerProfileMemoryAgent",
+          "mode": "llm_only",
+          "event_id": null,
+          "created_at": "2026-06-11T08:20:58+08:00",
+          "kt_observation": {
+            "schema": "kt_observation.v1",
+            "agent": "KTObservationBuilder",
+            "point_id": "计算机网络_第4章_网络层_内部网关协议RIP_OSPF",
+            "knowledge_point": "内部网关协议RIP/OSPF",
+            "observed_correct": false,
+            "correctness_label": "incorrect",
+            "weakness_type": "confusion_gap",
+            "evidence_confidence": 0.9,
+            "evidence_refs": [],
+            "source": "llm_dialogue_evidence"
+          },
+          "field_updates": [
+            {
+              "field": "weak_points",
+              "value": [
+                "内部网关协议RIP/OSPF"
+              ],
+              "confidence": 0.9,
+              "evidence": [],
+              "source": [
+                "Dialogue-KT",
+                "LLM-KT"
+              ],
+              "updated_at": "2026-06-11T08:20:58+08:00"
+            },
+            {
+              "field": "misconceptions",
+              "value": [
+                "混淆RIP和OSPF协议类型及度量依据"
+              ],
+              "confidence": 0.9,
+              "evidence": [],
+              "source": [
+                "Dialogue-KT"
+              ],
+              "updated_at": "2026-06-11T08:20:58+08:00"
+            },
+            {
+              "field": "weakness_type",
+              "value": [
+                "confusion_gap"
+              ],
+              "confidence": 0.9,
+              "evidence": [],
+              "source": [
+                "Dialogue-KT",
+                "LLM-KT"
+              ],
+              "updated_at": "2026-06-11T08:20:58+08:00"
+            }
+          ]
+        }
+      },
+      "scores": {
+        "ready": true,
+        "point_hit": true,
+        "correctness_hit": true,
+        "weakness_type_hit": true,
+        "misconception_hit": false,
+        "resource_preference_hit": true,
+        "learning_pace_hit": true
+      }
+    },
+    {
+      "case_id": "dns_unknown_030",
+      "expected": {
+        "primary_point": "DNS",
+        "primary_point_keywords": [
+          "DNS"
+        ],
+        "weakness_type": "direct_gap",
+        "observed_correct": false,
+        "profile_patch": {
+          "weak_points": [
+            "DNS"
+          ],
+          "misconceptions": [
+            "基础概念未激活"
+          ],
+          "resource_preference": []
+        }
+      },
+      "predicted": {
+        "status": "ready",
+        "fallback_reason": null,
+        "dialogue_evidence": {
+          "schema": "dialogue_evidence.v1",
+          "agent": "DialogueEvidenceExtractor",
+          "mode": "llm_only",
+          "knowledge_point": "DNS",
+          "point_id": "计算机网络_第6章_应用层_DNS",
+          "subject": "计算机网络",
+          "chapter": "第6章 应用层",
+          "correctness_label": "incorrect",
+          "observed_correct": false,
+          "weakness_type": "confusion_gap",
+          "misconception": "混淆DNS递归查询和迭代查询",
+          "confidence": 0.9,
+          "resource_preference": [],
+          "learning_goal": null,
+          "learning_pace": null,
+          "evidence_refs": []
+        },
+        "kt_observation": {
+          "schema": "kt_observation.v1",
+          "agent": "KTObservationBuilder",
+          "point_id": "计算机网络_第6章_应用层_DNS",
+          "knowledge_point": "DNS",
+          "observed_correct": false,
+          "correctness_label": "incorrect",
+          "weakness_type": "confusion_gap",
+          "evidence_confidence": 0.9,
+          "evidence_refs": [],
+          "source": "llm_dialogue_evidence"
+        },
+        "profile_patch": {
+          "schema": "profile_patch.v1",
+          "agent": "LearnerProfileMemoryAgent",
+          "mode": "llm_only",
+          "event_id": null,
+          "created_at": "2026-06-11T08:21:04+08:00",
+          "kt_observation": {
+            "schema": "kt_observation.v1",
+            "agent": "KTObservationBuilder",
+            "point_id": "计算机网络_第6章_应用层_DNS",
+            "knowledge_point": "DNS",
+            "observed_correct": false,
+            "correctness_label": "incorrect",
+            "weakness_type": "confusion_gap",
+            "evidence_confidence": 0.9,
+            "evidence_refs": [],
+            "source": "llm_dialogue_evidence"
+          },
+          "field_updates": [
+            {
+              "field": "weak_points",
+              "value": [
+                "DNS"
+              ],
+              "confidence": 0.9,
+              "evidence": [],
+              "source": [
+                "Dialogue-KT",
+                "LLM-KT"
+              ],
+              "updated_at": "2026-06-11T08:21:04+08:00"
+            },
+            {
+              "field": "misconceptions",
+              "value": [
+                "混淆DNS递归查询和迭代查询"
+              ],
+              "confidence": 0.9,
+              "evidence": [],
+              "source": [
+                "Dialogue-KT"
+              ],
+              "updated_at": "2026-06-11T08:21:04+08:00"
+            },
+            {
+              "field": "weakness_type",
+              "value": [
+                "confusion_gap"
+              ],
+              "confidence": 0.9,
+              "evidence": [],
+              "source": [
+                "Dialogue-KT",
+                "LLM-KT"
+              ],
+              "updated_at": "2026-06-11T08:21:04+08:00"
+            }
+          ]
+        }
+      },
+      "scores": {
+        "ready": true,
+        "point_hit": true,
+        "correctness_hit": true,
+        "weakness_type_hit": false,
+        "misconception_hit": false,
+        "resource_preference_hit": true,
+        "learning_pace_hit": true
+      }
+    },
+    {
+      "case_id": "tree_order_confusion_031",
+      "expected": {
+        "primary_point": "二叉树遍历",
+        "primary_point_keywords": [
+          "二叉树遍历"
+        ],
+        "weakness_type": "confusion_gap",
+        "observed_correct": false,
+        "profile_patch": {
+          "weak_points": [
+            "二叉树遍历"
+          ],
+          "misconceptions": [
+            "混淆二叉树遍历顺序"
+          ],
+          "resource_preference": []
+        }
+      },
+      "predicted": {
+        "status": "ready",
+        "fallback_reason": null,
+        "dialogue_evidence": {
+          "schema": "dialogue_evidence.v1",
+          "agent": "DialogueEvidenceExtractor",
+          "mode": "llm_only",
+          "knowledge_point": "树和森林转换",
+          "point_id": "数据结构_第5章_树和二叉树_树和森林转换",
+          "subject": "数据结构",
+          "chapter": "第5章 树和二叉树",
+          "correctness_label": "incorrect",
+          "observed_correct": false,
+          "weakness_type": "confusion_gap",
+          "misconception": "混淆后序和中序遍历顺序",
+          "confidence": 0.9,
+          "resource_preference": [],
+          "learning_goal": null,
+          "learning_pace": null,
+          "evidence_refs": []
+        },
+        "kt_observation": {
+          "schema": "kt_observation.v1",
+          "agent": "KTObservationBuilder",
+          "point_id": "数据结构_第5章_树和二叉树_树和森林转换",
+          "knowledge_point": "树和森林转换",
+          "observed_correct": false,
+          "correctness_label": "incorrect",
+          "weakness_type": "confusion_gap",
+          "evidence_confidence": 0.9,
+          "evidence_refs": [],
+          "source": "llm_dialogue_evidence"
+        },
+        "profile_patch": {
+          "schema": "profile_patch.v1",
+          "agent": "LearnerProfileMemoryAgent",
+          "mode": "llm_only",
+          "event_id": null,
+          "created_at": "2026-06-11T08:21:09+08:00",
+          "kt_observation": {
+            "schema": "kt_observation.v1",
+            "agent": "KTObservationBuilder",
+            "point_id": "数据结构_第5章_树和二叉树_树和森林转换",
+            "knowledge_point": "树和森林转换",
+            "observed_correct": false,
+            "correctness_label": "incorrect",
+            "weakness_type": "confusion_gap",
+            "evidence_confidence": 0.9,
+            "evidence_refs": [],
+            "source": "llm_dialogue_evidence"
+          },
+          "field_updates": [
+            {
+              "field": "weak_points",
+              "value": [
+                "树和森林转换"
+              ],
+              "confidence": 0.9,
+              "evidence": [],
+              "source": [
+                "Dialogue-KT",
+                "LLM-KT"
+              ],
+              "updated_at": "2026-06-11T08:21:09+08:00"
+            },
+            {
+              "field": "misconceptions",
+              "value": [
+                "混淆后序和中序遍历顺序"
+              ],
+              "confidence": 0.9,
+              "evidence": [],
+              "source": [
+                "Dialogue-KT"
+              ],
+              "updated_at": "2026-06-11T08:21:09+08:00"
+            },
+            {
+              "field": "weakness_type",
+              "value": [
+                "confusion_gap"
+              ],
+              "confidence": 0.9,
+              "evidence": [],
+              "source": [
+                "Dialogue-KT",
+                "LLM-KT"
+              ],
+              "updated_at": "2026-06-11T08:21:09+08:00"
+            }
+          ]
+        }
+      },
+      "scores": {
+        "ready": true,
+        "point_hit": false,
+        "correctness_hit": true,
+        "weakness_type_hit": true,
+        "misconception_hit": false,
+        "resource_preference_hit": true,
+        "learning_pace_hit": true
+      }
+    },
+    {
+      "case_id": "kmp_unknown_032",
+      "expected": {
+        "primary_point": "KMP模式匹配",
+        "primary_point_keywords": [
+          "KMP模式匹配",
+          "KMP"
+        ],
+        "weakness_type": "direct_gap",
+        "observed_correct": false,
+        "profile_patch": {
+          "weak_points": [
+            "KMP模式匹配"
+          ],
+          "misconceptions": [
+            "基础概念未激活"
+          ],
+          "resource_preference": []
+        }
+      },
+      "predicted": {
+        "status": "ready",
+        "fallback_reason": null,
+        "dialogue_evidence": {
+          "schema": "dialogue_evidence.v1",
+          "agent": "DialogueEvidenceExtractor",
+          "mode": "llm_only",
+          "knowledge_point": "KMP模式匹配",
+          "point_id": "数据结构_第4章_串_数组和广义表_KMP模式匹配",
+          "subject": "数据结构",
+          "chapter": "第4章 串、数组和广义表",
+          "correctness_label": "incorrect",
+          "observed_correct": false,
+          "weakness_type": "direct_gap",
+          "misconception": "基础概念未激活",
+          "confidence": 0.9,
+          "resource_preference": [],
+          "learning_goal": null,
+          "learning_pace": null,
+          "evidence_refs": []
+        },
+        "kt_observation": {
+          "schema": "kt_observation.v1",
+          "agent": "KTObservationBuilder",
+          "point_id": "数据结构_第4章_串_数组和广义表_KMP模式匹配",
+          "knowledge_point": "KMP模式匹配",
+          "observed_correct": false,
+          "correctness_label": "incorrect",
+          "weakness_type": "direct_gap",
+          "evidence_confidence": 0.9,
+          "evidence_refs": [],
+          "source": "llm_dialogue_evidence"
+        },
+        "profile_patch": {
+          "schema": "profile_patch.v1",
+          "agent": "LearnerProfileMemoryAgent",
+          "mode": "llm_only",
+          "event_id": null,
+          "created_at": "2026-06-11T08:21:14+08:00",
+          "kt_observation": {
+            "schema": "kt_observation.v1",
+            "agent": "KTObservationBuilder",
+            "point_id": "数据结构_第4章_串_数组和广义表_KMP模式匹配",
+            "knowledge_point": "KMP模式匹配",
+            "observed_correct": false,
+            "correctness_label": "incorrect",
+            "weakness_type": "direct_gap",
+            "evidence_confidence": 0.9,
+            "evidence_refs": [],
+            "source": "llm_dialogue_evidence"
+          },
+          "field_updates": [
+            {
+              "field": "weak_points",
+              "value": [
+                "KMP模式匹配"
+              ],
+              "confidence": 0.9,
+              "evidence": [],
+              "source": [
+                "Dialogue-KT",
+                "LLM-KT"
+              ],
+              "updated_at": "2026-06-11T08:21:14+08:00"
+            },
+            {
+              "field": "misconceptions",
+              "value": [
+                "基础概念未激活"
+              ],
+              "confidence": 0.9,
+              "evidence": [],
+              "source": [
+                "Dialogue-KT"
+              ],
+              "updated_at": "2026-06-11T08:21:14+08:00"
+            },
+            {
+              "field": "weakness_type",
+              "value": [
+                "direct_gap"
+              ],
+              "confidence": 0.9,
+              "evidence": [],
+              "source": [
+                "Dialogue-KT",
+                "LLM-KT"
+              ],
+              "updated_at": "2026-06-11T08:21:14+08:00"
+            }
+          ]
+        }
+      },
+      "scores": {
+        "ready": true,
+        "point_hit": true,
+        "correctness_hit": true,
+        "weakness_type_hit": true,
+        "misconception_hit": true,
+        "resource_preference_hit": true,
+        "learning_pace_hit": true
+      }
+    },
+    {
+      "case_id": "shortest_path_correct_033",
+      "expected": {
+        "primary_point": "最短路径",
+        "primary_point_keywords": [
+          "最短路径",
+          "Dijkstra",
+          "Floyd"
+        ],
+        "weakness_type": "direct_gap",
+        "observed_correct": true,
+        "profile_patch": {
+          "weak_points": [],
+          "misconceptions": [],
+          "resource_preference": []
+        }
+      },
+      "predicted": {
+        "status": "ready",
+        "fallback_reason": null,
+        "dialogue_evidence": {
+          "schema": "dialogue_evidence.v1",
+          "agent": "DialogueEvidenceExtractor",
+          "mode": "llm_only",
+          "knowledge_point": "最短路径",
+          "point_id": "数据结构_第6章_图_最短路径",
+          "subject": "数据结构",
+          "chapter": "第6章 图",
+          "correctness_label": "correct",
+          "observed_correct": true,
+          "weakness_type": "none",
+          "misconception": "",
+          "confidence": 1.0,
+          "resource_preference": [],
+          "learning_goal": null,
+          "learning_pace": null,
+          "evidence_refs": []
+        },
+        "kt_observation": {
+          "schema": "kt_observation.v1",
+          "agent": "KTObservationBuilder",
+          "point_id": "数据结构_第6章_图_最短路径",
+          "knowledge_point": "最短路径",
+          "observed_correct": true,
+          "correctness_label": "correct",
+          "weakness_type": "none",
+          "evidence_confidence": 1.0,
+          "evidence_refs": [],
+          "source": "llm_dialogue_evidence"
+        },
+        "profile_patch": {
+          "schema": "profile_patch.v1",
+          "agent": "LearnerProfileMemoryAgent",
+          "mode": "llm_only",
+          "event_id": null,
+          "created_at": "2026-06-11T08:21:19+08:00",
+          "kt_observation": {
+            "schema": "kt_observation.v1",
+            "agent": "KTObservationBuilder",
+            "point_id": "数据结构_第6章_图_最短路径",
+            "knowledge_point": "最短路径",
+            "observed_correct": true,
+            "correctness_label": "correct",
+            "weakness_type": "none",
+            "evidence_confidence": 1.0,
+            "evidence_refs": [],
+            "source": "llm_dialogue_evidence"
+          },
+          "field_updates": []
+        }
+      },
+      "scores": {
+        "ready": true,
+        "point_hit": true,
+        "correctness_hit": true,
+        "weakness_type_hit": true,
+        "misconception_hit": false,
+        "resource_preference_hit": true,
+        "learning_pace_hit": true
+      }
+    },
+    {
+      "case_id": "hash_correct_034",
+      "expected": {
+        "primary_point": "哈希表",
+        "primary_point_keywords": [
+          "哈希表"
+        ],
+        "weakness_type": "direct_gap",
+        "observed_correct": true,
+        "profile_patch": {
+          "weak_points": [],
+          "misconceptions": [],
+          "resource_preference": []
+        }
+      },
+      "predicted": {
+        "status": "ready",
+        "fallback_reason": null,
+        "dialogue_evidence": {
+          "schema": "dialogue_evidence.v1",
+          "agent": "DialogueEvidenceExtractor",
+          "mode": "llm_only",
+          "knowledge_point": "哈希表",
+          "point_id": "数据结构_第7章_查找_哈希表",
+          "subject": "数据结构",
+          "chapter": "第7章 查找",
+          "correctness_label": "correct",
+          "observed_correct": true,
+          "weakness_type": "none",
+          "misconception": "",
+          "confidence": 1.0,
+          "resource_preference": [],
+          "learning_goal": null,
+          "learning_pace": null,
+          "evidence_refs": []
+        },
+        "kt_observation": {
+          "schema": "kt_observation.v1",
+          "agent": "KTObservationBuilder",
+          "point_id": "数据结构_第7章_查找_哈希表",
+          "knowledge_point": "哈希表",
+          "observed_correct": true,
+          "correctness_label": "correct",
+          "weakness_type": "none",
+          "evidence_confidence": 1.0,
+          "evidence_refs": [],
+          "source": "llm_dialogue_evidence"
+        },
+        "profile_patch": {
+          "schema": "profile_patch.v1",
+          "agent": "LearnerProfileMemoryAgent",
+          "mode": "llm_only",
+          "event_id": null,
+          "created_at": "2026-06-11T08:21:23+08:00",
+          "kt_observation": {
+            "schema": "kt_observation.v1",
+            "agent": "KTObservationBuilder",
+            "point_id": "数据结构_第7章_查找_哈希表",
+            "knowledge_point": "哈希表",
+            "observed_correct": true,
+            "correctness_label": "correct",
+            "weakness_type": "none",
+            "evidence_confidence": 1.0,
+            "evidence_refs": [],
+            "source": "llm_dialogue_evidence"
+          },
+          "field_updates": []
+        }
+      },
+      "scores": {
+        "ready": true,
+        "point_hit": true,
+        "correctness_hit": true,
+        "weakness_type_hit": true,
+        "misconception_hit": false,
+        "resource_preference_hit": true,
+        "learning_pace_hit": true
+      }
+    },
+    {
+      "case_id": "profile_textbook_steps_035",
+      "expected": {
+        "primary_point": "OSI/RM与TCP/IP模型",
+        "primary_point_keywords": [
+          "OSI/RM与TCP/IP模型",
+          "TCP/IP模型",
+          "OSI"
+        ],
+        "weakness_type": "confusion_gap",
+        "observed_correct": false,
+        "profile_patch": {
+          "weak_points": [
+            "OSI/RM与TCP/IP模型"
+          ],
+          "misconceptions": [
+            "混淆OSI与TCP/IP分层"
+          ],
+          "resource_preference": [
+            "textbook_page",
+            "step_by_step"
+          ],
+          "learning_pace": "每天晚上能学1小时"
+        }
+      },
+      "predicted": {
+        "status": "ready",
+        "fallback_reason": null,
+        "dialogue_evidence": {
+          "schema": "dialogue_evidence.v1",
+          "agent": "DialogueEvidenceExtractor",
+          "mode": "llm_only",
+          "knowledge_point": "计算机网络体系结构",
+          "point_id": "计算机网络_第1章_概述_计算机网络体系结构",
+          "subject": "计算机网络",
+          "chapter": "第1章 概述",
+          "correctness_label": "incorrect",
+          "observed_correct": false,
+          "weakness_type": "confusion_gap",
+          "misconception": "混淆会话层、表示层到TCP/IP里的对应关系",
+          "confidence": 0.9,
+          "resource_preference": [
+            "textbook_page",
+            "step_by_step"
+          ],
+          "learning_goal": null,
+          "learning_pace": "每天晚上能学1小时",
+          "evidence_refs": [
+            "kp::计算机网络_第1章_概述_计算机网络体系结构",
+            "kp::计算机网络_第1章_概述_OSI_RM与TCP_IP模型"
+          ]
+        },
+        "kt_observation": {
+          "schema": "kt_observation.v1",
+          "agent": "KTObservationBuilder",
+          "point_id": "计算机网络_第1章_概述_计算机网络体系结构",
+          "knowledge_point": "计算机网络体系结构",
+          "observed_correct": false,
+          "correctness_label": "incorrect",
+          "weakness_type": "confusion_gap",
+          "evidence_confidence": 0.9,
+          "evidence_refs": [
+            "kp::计算机网络_第1章_概述_计算机网络体系结构",
+            "kp::计算机网络_第1章_概述_OSI_RM与TCP_IP模型"
+          ],
+          "source": "llm_dialogue_evidence"
+        },
+        "profile_patch": {
+          "schema": "profile_patch.v1",
+          "agent": "LearnerProfileMemoryAgent",
+          "mode": "llm_only",
+          "event_id": null,
+          "created_at": "2026-06-11T08:21:31+08:00",
+          "kt_observation": {
+            "schema": "kt_observation.v1",
+            "agent": "KTObservationBuilder",
+            "point_id": "计算机网络_第1章_概述_计算机网络体系结构",
+            "knowledge_point": "计算机网络体系结构",
+            "observed_correct": false,
+            "correctness_label": "incorrect",
+            "weakness_type": "confusion_gap",
+            "evidence_confidence": 0.9,
+            "evidence_refs": [
+              "kp::计算机网络_第1章_概述_计算机网络体系结构",
+              "kp::计算机网络_第1章_概述_OSI_RM与TCP_IP模型"
+            ],
+            "source": "llm_dialogue_evidence"
+          },
+          "field_updates": [
+            {
+              "field": "weak_points",
+              "value": [
+                "计算机网络体系结构"
+              ],
+              "confidence": 0.9,
+              "evidence": [
+                "kp::计算机网络_第1章_概述_计算机网络体系结构",
+                "kp::计算机网络_第1章_概述_OSI_RM与TCP_IP模型"
+              ],
+              "source": [
+                "Dialogue-KT",
+                "LLM-KT"
+              ],
+              "updated_at": "2026-06-11T08:21:31+08:00"
+            },
+            {
+              "field": "misconceptions",
+              "value": [
+                "混淆会话层、表示层到TCP/IP里的对应关系"
+              ],
+              "confidence": 0.9,
+              "evidence": [
+                "kp::计算机网络_第1章_概述_计算机网络体系结构",
+                "kp::计算机网络_第1章_概述_OSI_RM与TCP_IP模型"
+              ],
+              "source": [
+                "Dialogue-KT"
+              ],
+              "updated_at": "2026-06-11T08:21:31+08:00"
+            },
+            {
+              "field": "weakness_type",
+              "value": [
+                "confusion_gap"
+              ],
+              "confidence": 0.9,
+              "evidence": [
+                "kp::计算机网络_第1章_概述_计算机网络体系结构",
+                "kp::计算机网络_第1章_概述_OSI_RM与TCP_IP模型"
+              ],
+              "source": [
+                "Dialogue-KT",
+                "LLM-KT"
+              ],
+              "updated_at": "2026-06-11T08:21:31+08:00"
+            },
+            {
+              "field": "resource_preference",
+              "value": [
+                "textbook_page",
+                "step_by_step"
+              ],
+              "confidence": 0.78,
+              "evidence": [
+                "kp::计算机网络_第1章_概述_计算机网络体系结构",
+                "kp::计算机网络_第1章_概述_OSI_RM与TCP_IP模型"
+              ],
+              "source": [
+                "User Profile with LLMs",
+                "TutorLLM"
+              ],
+              "updated_at": "2026-06-11T08:21:31+08:00"
+            },
+            {
+              "field": "learning_pace",
+              "value": "每天晚上能学1小时",
+              "confidence": 0.8,
+              "evidence": [
+                "kp::计算机网络_第1章_概述_计算机网络体系结构",
+                "kp::计算机网络_第1章_概述_OSI_RM与TCP_IP模型"
+              ],
+              "source": [
+                "User Profile with LLMs"
+              ],
+              "updated_at": "2026-06-11T08:21:31+08:00"
+            }
+          ]
+        }
+      },
+      "scores": {
+        "ready": true,
+        "point_hit": false,
+        "correctness_hit": true,
+        "weakness_type_hit": true,
+        "misconception_hit": false,
+        "resource_preference_hit": true,
+        "learning_pace_hit": true
+      }
+    }
+  ]
+}

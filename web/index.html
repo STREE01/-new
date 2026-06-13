@@ -1,0 +1,75 @@
+﻿<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>知学云卷 - 408 学习工作台</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body class="app-scene">
+    <section class="profile-gate" id="profileGate">
+      <div class="profile-gate-shell">
+        <p class="profile-gate-kicker">角色选择</p>
+        <div class="profile-gate-head">
+          <span class="profile-gate-line" aria-hidden="true"></span>
+          <h1>请选择您的身份角色</h1>
+          <span class="profile-gate-line" aria-hidden="true"></span>
+        </div>
+        <div class="profile-role-grid" id="profileRoleGrid">
+          <button class="profile-role-card is-active" type="button" data-role="student" aria-label="进入学生端">
+            <span class="profile-role-frame" aria-hidden="true"></span>
+            <span class="profile-role-mark">学</span>
+            <span class="profile-role-label">学生端</span>
+            <strong>学习闭环入口</strong>
+          </button>
+          <button class="profile-role-card" type="button" data-role="teacher" aria-label="进入教师教研端">
+            <span class="profile-role-frame" aria-hidden="true"></span>
+            <span class="profile-role-mark">教</span>
+            <span class="profile-role-label">教师 / 教研端</span>
+            <strong>课程建设工作台</strong>
+          </button>
+          <button class="profile-role-card" type="button" data-role="admin" aria-label="进入管理端">
+            <span class="profile-role-frame" aria-hidden="true"></span>
+            <span class="profile-role-mark">管</span>
+            <span class="profile-role-label">管理端</span>
+            <strong>系统治理工作台</strong>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <div class="app-shell">
+      <aside class="app-sidebar">
+        <a class="app-brand" href="/index.html" aria-label="知学云卷首页">
+          <span class="app-brand-seal">Edu</span>
+          <span class="app-brand-text">知学云卷</span>
+        </a>
+
+        <nav class="app-nav" aria-label="主导航">
+          <a class="app-nav-item is-active" href="#overview">总览</a>
+        </nav>
+
+        <div class="app-sidebar-note">
+          <span>今日重点</span>
+          <strong>先把薄弱链路补齐</strong>
+        </div>
+      </aside>
+
+      <main class="app-main">
+        <header class="app-header" id="overview">
+          <div>
+            <p class="app-kicker">408 学情诊断</p>
+            <h1>把不会的地方，落到一张可追溯的知识图上。</h1>
+          </div>
+          <div class="app-header-actions">
+            <a class="app-text-link" href="/login.html">退出</a>
+            <button class="app-primary-action" type="button" id="dashboardQuickDiagnose">开始诊断</button>
+          </div>
+        </header>
+
+      </main>
+    </div>
+
+    <script src="/app.js"></script>
+  </body>
+</html>
